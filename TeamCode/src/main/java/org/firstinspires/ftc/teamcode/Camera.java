@@ -16,6 +16,7 @@ import org.firstinspires.ftc.vision.apriltag.AprilTagDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagGameDatabase;
 import org.firstinspires.ftc.vision.apriltag.AprilTagLibrary;
 import org.firstinspires.ftc.vision.apriltag.AprilTagProcessor;
+import org.firstinspires.ftc.vision.apriltag.AprilTagSingleDetection;
 
 import java.util.List;
 import java.util.concurrent.TimeUnit;
@@ -27,7 +28,7 @@ public class Camera
 
     private AprilTagProcessor aprilTag = null;
 
-    private AprilTagDetection detected = null;
+    private AprilTagSingleDetection detected = null;
 
     public void init(HardwareMap hardwareMap)
     {
@@ -41,7 +42,7 @@ public class Camera
         aprilTag = new AprilTagProcessor.Builder()
                 .setDrawTagOutline(true)
                 .setTagFamily(AprilTagProcessor.TagFamily.TAG_36h11)
-                .setTagLibrary(bioBuzzTags)
+                .setTagLibrary(AprilTagGameDatabase.getBioBuzzTagLibrary())
                 .build();
         webcam = new VisionPortal.Builder()
                 .setCamera(hardwareMap.get(WebcamName.class, "Webcam 1"))

@@ -11,9 +11,11 @@ import org.firstinspires.ftc.robotcore.external.hardware.camera.WebcamName;
 import org.firstinspires.ftc.robotcore.external.hardware.camera.controls.ExposureControl;
 import org.firstinspires.ftc.robotcore.external.hardware.camera.controls.GainControl;
 import org.firstinspires.ftc.vision.VisionPortal;
+import org.firstinspires.ftc.vision.apriltag.AprilTagClusterDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagLibrary;
 import org.firstinspires.ftc.vision.apriltag.AprilTagProcessor;
+import org.firstinspires.ftc.vision.apriltag.AprilTagSingleDetection;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -29,8 +31,6 @@ public class AprilTagTest extends LinearOpMode
     AprilTagProcessor aprilTag = null;
     AprilTagDetection detectedTag = null;
 
-    private Camera webcam;
-
     private double[] motorVals;
 
     private ElapsedTime runtime = new ElapsedTime();
@@ -39,9 +39,8 @@ public class AprilTagTest extends LinearOpMode
     public void runOpMode()
     {
         robot.init(hardwareMap);
-        webcam = robot.getCamera();
 
-        telemetry.addData("Type", " Shi");
+        telemetry.addData("Robot", " On");
         telemetry.update();
 
         waitForStart();
@@ -51,7 +50,7 @@ public class AprilTagTest extends LinearOpMode
         {
 
             //AprilTagDetection detectedTag = robot.getDetection(targetTag);
-            AprilTagDetection detection = robot.getDetection(37);
+            AprilTagClusterDetection detection = robot.getCluster();
             /*
             for(AprilTagDetection detection : detections) {
 
@@ -67,8 +66,11 @@ public class AprilTagTest extends LinearOpMode
 
             if(detection != null)
             {
-                telemetry.addData("Found", "ID %d (%s)", detection.id, detection.metadata.name);
-
+                telemetry.addData("Found", "Name %s", detection.metadata.name);
+                telemetry.addData("Range", "%5.1f inches ", detection.ftcPose.range);
+                telemetry.addData("Bearing", "%3.0f degrees", detection.ftcPose.bearing);
+                telemetry.addData("Yaw", "%3.0f degrees", detection.ftcPose.yaw);
+                telemetry.addData("\n>", "Drive using joysticks to find valid target\n");
             }
 
             //use controllers to move the robot. Update the position in telemetry

@@ -59,6 +59,7 @@ public class DriverMode extends LinearOpMode
         runtime.reset();
 
         //robot.whack(90);
+        robot.goon(-1);
 
         // Runs until opMode is disabled
         while (opModeIsActive())
@@ -127,19 +128,19 @@ public class DriverMode extends LinearOpMode
             }
 
 
-            double intake1 = gamepad2.right_stick_y * MAX_IN;
-            double intake2 = gamepad2.left_stick_y * MAX_IN;
+            double intake1 = gamepad2.right_stick_y * (MAX_IN/3);
+            double intake2 = gamepad2.left_stick_y * (MAX_IN/3);
 
             if(inputting)
             {
-                intake1 = MAX_IN;
-                intake2 = MAX_IN;
+                intake1 = MAX_IN/3;
+                intake2 = MAX_IN/3;
             }
 
             if(gamepad2.left_trigger_pressed)
             {
-                intake1 /= 3;
-                intake2 /= 3;
+                intake1 = MAX_IN;
+                intake2 = MAX_IN;
                 blaster /= 3;
             }
             robot.setIntake1(intake1);
@@ -160,5 +161,6 @@ public class DriverMode extends LinearOpMode
             telemetry.addData("Whacker Position", "%4.2f", motorVals[6]);
             telemetry.update();
         }
+        robot.goon(0);
     }
 }

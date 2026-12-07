@@ -6,6 +6,7 @@ import org.firstinspires.ftc.vision.VisionPortal;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 
+import org.firstinspires.ftc.vision.apriltag.AprilTagClusterDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagDetection;
 import org.firstinspires.ftc.vision.apriltag.AprilTagProcessor;
 import org.firstinspires.ftc.robotcore.external.hardware.camera.WebcamName;
@@ -20,6 +21,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import org.firstinspires.ftc.robotcore.external.hardware.camera.WebcamName;
 import org.firstinspires.ftc.vision.VisionPortal;
 import org.firstinspires.ftc.vision.apriltag.AprilTagProcessor;
+import org.firstinspires.ftc.vision.apriltag.AprilTagSingleDetection;
 
 import com.qualcomm.robotcore.eventloop.opmode.OpMode;
 import com.qualcomm.robotcore.hardware.HardwareMap;
@@ -46,6 +48,8 @@ public class Hardware
 
     private Servo whacker;
 
+    private DcMotor goon;
+
     private Camera webcam;
 
     public void init(HardwareMap hardwareMap)
@@ -63,6 +67,8 @@ public class Hardware
         intake2 = hardwareMap.get(DcMotor.class, "intake2");
 
         whacker = hardwareMap.get(Servo.class, "whacker");
+
+        goon = hardwareMap.get(DcMotor.class, "goon");
         // Initialize direction of motors
         frontLeft.setDirection(DcMotor.Direction.REVERSE);
         backLeft.setDirection(DcMotor.Direction.REVERSE);
@@ -141,19 +147,41 @@ public class Hardware
     {
         intake2.setPower(power);
     }
+
+    public void goon(double power)
+    {
+        goon.setPower(power);
+    }
     public void setBlaseter(double power)
     {
         ballBlaster.setPower(power);
     }
 
-    public AprilTagDetection getDetection(int id)
+    public AprilTagSingleDetection getDetection(int id)
     {
         List<AprilTagDetection> list = webcam.getTags();
         for(AprilTagDetection detection : list)
         {
-            if(detection.metadata != null && detection.metadata.id == id)
+            if(detection instanceof AprilTagSingleDetection &&
+                    ((AprilTagSingleDetection) detection).metadata != null &&
+                    ((AprilTagSingleDetection)detection).metadata.id == id)
             {
-                return detection;
+                return ((AprilTagSingleDetection)detection);
+            }
+        }
+        return null;
+    }
+
+    public AprilTagClusterDetection getCluster(String name)
+    {
+        List<AprilTagDetection> list = webcam.getTags();
+        for(AprilTagDetection detection : list)
+        {
+            if(detection instanceof AprilTagClusterDetection &&
+                    ((AprilTagClusterDetection)detection).metadata.name.equals(name))
+            {
+                AprilTagClusterDetection ret = (AprilTagClusterDetection) detection;
+                return ret;
             }
         }
         return null;
