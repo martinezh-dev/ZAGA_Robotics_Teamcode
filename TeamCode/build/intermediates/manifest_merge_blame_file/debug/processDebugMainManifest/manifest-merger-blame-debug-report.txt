@@ -185,493 +185,494 @@
 108-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:9-41
 109        android:largeHeap="true"
 109-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:9-33
-110        android:theme="@style/AppThemeRedRC"
-110-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:17:9-45
-111        android:usesCleartextTraffic="true" > <!-- Indicates to the ControlHubUpdater what the latest version of the Control Hub is that this app supports -->
-111-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:9-44
-112        <meta-data
-112-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:9-23:33
-113            android:name="org.firstinspires.latestSupportedControlHubVersion"
-113-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-78
-114            android:value="1" /> <!-- The main robot controller activity -->
-114-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:23:13-30
-115        <activity
-115-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:26:9-37:20
-116            android:name="org.firstinspires.ftc.robotcontroller.internal.PermissionValidatorWrapper"
-116-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:27:13-101
-117            android:configChanges="orientation|screenSize"
-117-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:13-59
-118            android:label="@string/app_name"
-118-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:13-45
-119            android:launchMode="singleTask"
-119-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:13-44
-120            android:screenOrientation="fullUser" >
-120-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:13-49
-121            <intent-filter>
-121-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:32:13-36:29
-122                <category android:name="android.intent.category.LAUNCHER" />
-122-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:33:17-77
-122-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:33:27-74
-123
-124                <action android:name="android.intent.action.MAIN" />
-124-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:35:17-69
-124-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:35:25-66
-125            </intent-filter>
-126        </activity>
-127        <activity
-127-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:38:9-56:20
-128            android:name="org.firstinspires.ftc.robotcontroller.internal.FtcRobotControllerActivity"
-128-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:39:13-101
-129            android:configChanges="orientation|screenSize"
-129-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:40:13-59
-130            android:label="@string/app_name"
-130-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:41:13-45
-131            android:launchMode="singleTask"
-131-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:42:13-44
-132            android:screenOrientation="fullUser" >
-132-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:43:13-49
-133            <intent-filter>
-133-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:44:13-46:29
-134                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
-134-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:17-90
-134-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:25-87
-135            </intent-filter>
-136
-137            <meta-data
-137-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:48:13-50:57
-138                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
-138-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:49:17-79
-139                android:resource="@xml/device_filter" />
-139-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:50:17-54
-140
-141            <!-- org.firstinspires.main.entry indicates that this app is compatible with the Dragonboard Control Hub -->
-142            <meta-data
-142-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:53:13-55:40
-143                android:name="org.firstinspires.main.entry"
-143-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:54:17-60
-144                android:value="true" />
-144-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:55:17-37
-145        </activity> <!-- The robot controller service in which most of the robot functionality is managed -->
-146        <service
-146-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:59:9-61:38
-147            android:name="com.qualcomm.ftccommon.FtcRobotControllerService"
-147-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:60:13-76
-148            android:enabled="true" /> <!-- Assistant that autostarts the robot controller on android boot (if it's supposed to) -->
-148-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:61:13-35
-149        <receiver
-149-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:64:9-75:20
-150            android:name="org.firstinspires.ftc.ftccommon.internal.RunOnBoot"
-150-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:65:13-78
-151            android:enabled="true"
-151-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:66:13-35
-152            android:exported="true"
-152-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:67:13-36
-153            android:permission="android.permission.RECEIVE_BOOT_COMPLETED" >
-153-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:68:13-75
-154            <intent-filter>
-154-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:69:13-74:29
-155                <category android:name="android.intent.category.DEFAULT" />
-155-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:70:17-76
-155-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:70:27-73
-156
-157                <action android:name="android.intent.action.BOOT_COMPLETED" />
-157-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:72:17-79
-157-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:72:25-76
-158                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
-158-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:73:17-82
-158-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:73:25-79
-159            </intent-filter>
-160        </receiver>
-161
-162        <activity
-162-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:17:9-21:20
-163            android:name="org.firstinspires.ftc.ftccommon.internal.ProgramAndManageActivity"
-163-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:18:13-93
-164            android:configChanges="orientation|screenSize"
-164-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:19:13-59
-165            android:label="@string/program_and_manage_activity" >
-165-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:20:13-64
-166        </activity>
-167        <activity
-167-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:24:9-28:47
-168            android:name="com.qualcomm.ftccommon.StackTraceActivity"
-168-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:25:13-69
-169            android:configChanges="orientation|screenSize"
-169-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:26:13-59
-170            android:exported="true"
-170-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:27:13-36
-171            android:launchMode="singleTask" />
-171-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:28:13-44
-172        <activity
-172-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:29:9-33:20
-173            android:name="com.qualcomm.ftccommon.FtcRobotControllerSettingsActivity"
-173-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:30:13-85
-174            android:exported="true"
-174-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:31:13-36
-175            android:label="@string/settings_activity" >
-175-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:32:13-54
-176        </activity>
-177        <activity
-177-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:34:9-39:20
-178            android:name="com.qualcomm.ftccommon.configuration.FtcLoadFileActivity"
-178-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:35:13-84
-179            android:configChanges="orientation|screenSize"
-179-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:36:13-59
-180            android:exported="true"
-180-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:37:13-36
-181            android:label="@string/configure_activity" >
-181-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:38:13-55
-182        </activity>
-183        <activity
-183-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:40:9-45:20
-184            android:name="com.qualcomm.ftccommon.configuration.ConfigureFromTemplateActivity"
-184-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:41:13-94
-185            android:configChanges="orientation|screenSize"
-185-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:42:13-59
-186            android:exported="true"
-186-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:43:13-36
-187            android:label="@string/title_activity_configfromtemplate" >
-187-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:44:13-70
-188        </activity>
-189        <activity
-189-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:46:9-51:20
-190            android:name="com.qualcomm.ftccommon.ViewLogsActivity"
-190-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:47:13-67
-191            android:configChanges="orientation|screenSize"
-191-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:48:13-59
-192            android:exported="true"
-192-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:49:13-36
-193            android:label="@string/view_logs_activity" >
-193-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:50:13-55
-194        </activity>
-195        <activity
-195-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:52:9-56:20
-196            android:name="com.qualcomm.ftccommon.configuration.FtcConfigurationActivity"
-196-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:53:13-89
-197            android:configChanges="orientation|screenSize"
-197-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:54:13-59
-198            android:label="@string/app_name" >
-198-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:55:13-45
-199        </activity>
-200        <activity
-200-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:57:9-61:20
-201            android:name="com.qualcomm.ftccommon.configuration.ConfigurationTreeActivity"
-201-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:58:13-90
-202            android:configChanges="orientation|screenSize"
-202-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:59:13-59
-203            android:label="@string/title_activity_config_tree" >
-203-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:60:13-63
-204        </activity>
-205        <activity
-205-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:62:9-66:20
-206            android:name="com.qualcomm.ftccommon.configuration.FtcNewFileActivity"
-206-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:63:13-83
-207            android:configChanges="orientation|screenSize"
-207-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:64:13-59
-208            android:label="@string/app_name" >
-208-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:65:13-45
-209        </activity>
-210        <activity
-210-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:67:9-71:20
-211            android:name="com.qualcomm.ftccommon.FtcAdvancedRCSettingsActivity"
-211-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:68:13-80
-212            android:exported="true"
-212-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:69:13-36
-213            android:label="@string/titleAdvancedRCSettings" >
-213-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:70:13-60
-214        </activity>
-215        <activity
-215-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:72:9-75:20
-216            android:name="com.qualcomm.ftccommon.FtcLynxFirmwareUpdateActivity"
-216-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:73:13-80
-217            android:exported="true" >
-217-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:74:13-36
-218        </activity>
-219        <activity
-219-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:76:9-79:20
-220            android:name="com.qualcomm.ftccommon.FtcLynxModuleAddressUpdateActivity"
-220-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:77:13-85
-221            android:exported="true" >
-221-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:78:13-36
-222        </activity>
-223        <activity
-223-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:80:9-84:20
-224            android:name="com.qualcomm.ftccommon.FtcWifiDirectChannelSelectorActivity"
-224-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:81:13-87
-225            android:exported="true"
-225-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:82:13-36
-226            android:label="@string/title_activity_wifi_channel_selector" >
-226-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:83:13-73
-227        </activity>
-228        <activity
-228-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:85:9-89:20
-229            android:name="com.qualcomm.ftccommon.FtcWifiDirectRememberedGroupsActivity"
-229-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:86:13-88
-230            android:exported="true"
-230-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:87:13-36
-231            android:label="@string/title_activity_wifi_remembered_groups_editor" >
-231-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:88:13-81
-232        </activity>
-233        <activity
-233-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:90:9-93:20
-234            android:name="com.qualcomm.ftccommon.AboutActivity"
-234-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:91:13-64
-235            android:label="@string/about_activity" >
-235-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:92:13-51
-236        </activity>
-237        <activity
-237-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:94:9-97:20
-238            android:name="com.qualcomm.ftccommon.FtcAboutActivity"
-238-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:95:13-67
-239            android:label="@string/ftc_about_activity" >
-239-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:96:13-55
-240        </activity>
-241        <activity
-241-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:98:9-103:20
-242            android:name="com.qualcomm.ftccommon.configuration.EditSwapUsbDevices"
-242-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:99:13-83
-243            android:configChanges="orientation|screenSize"
-243-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:100:13-59
-244            android:label="@string/edit_swap_devices_activity"
-244-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:101:13-63
-245            android:windowSoftInputMode="stateHidden" >
-245-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:102:13-54
-246        </activity>
-247        <activity
-247-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:104:9-109:20
-248            android:name="com.qualcomm.ftccommon.configuration.EditMotorListActivity"
-248-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:105:13-86
-249            android:configChanges="orientation|screenSize"
-249-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:106:13-59
-250            android:label="@string/edit_motor_controller_activity"
-250-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:107:13-67
-251            android:windowSoftInputMode="stateHidden" >
-251-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:108:13-54
-252        </activity>
-253        <activity
-253-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:110:9-115:20
-254            android:name="com.qualcomm.ftccommon.configuration.EditServoListActivity"
-254-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:111:13-86
-255            android:configChanges="orientation|screenSize"
-255-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:112:13-59
-256            android:label="@string/edit_servo_controller_activity"
-256-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:113:13-67
-257            android:windowSoftInputMode="stateHidden|adjustResize" >
-257-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:114:13-67
-258        </activity>
-259        <activity
-259-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:116:9-121:20
-260            android:name="com.qualcomm.ftccommon.configuration.EditLynxModuleActivity"
-260-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:117:13-87
-261            android:configChanges="orientation|screenSize"
-261-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:118:13-59
-262            android:label="@string/edit_lynx_module_controller_activity"
-262-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:119:13-73
-263            android:windowSoftInputMode="stateHidden|adjustResize" >
-263-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:120:13-67
-264        </activity>
-265        <activity
-265-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:122:9-127:20
-266            android:name="com.qualcomm.ftccommon.configuration.EditLynxUsbDeviceActivity"
-266-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:123:13-90
-267            android:configChanges="orientation|screenSize"
-267-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:124:13-59
-268            android:label="@string/edit_lynx_usb_device_activity"
-268-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:125:13-66
-269            android:windowSoftInputMode="stateHidden|adjustResize" >
-269-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:126:13-67
-270        </activity>
-271        <activity
-271-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:128:9-133:20
-272            android:name="com.qualcomm.ftccommon.configuration.EditWebcamActivity"
-272-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:129:13-83
-273            android:configChanges="orientation|screenSize"
-273-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:130:13-59
-274            android:label="@string/edit_webcam_activity"
-274-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:131:13-57
-275            android:windowSoftInputMode="stateHidden|adjustResize" >
-275-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:132:13-67
-276        </activity>
-277        <activity
-277-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:134:9-139:20
-278            android:name="com.qualcomm.ftccommon.configuration.EditPWMDevicesActivity"
-278-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:135:13-87
-279            android:configChanges="orientation|screenSize"
-279-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:136:13-59
-280            android:label="@string/edit_pwm_devices_activity"
-280-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:137:13-62
-281            android:windowSoftInputMode="stateHidden|adjustResize" >
-281-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:138:13-67
-282        </activity>
-283        <activity
-283-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:140:9-145:20
-284            android:name="com.qualcomm.ftccommon.configuration.EditAnalogInputDevicesActivity"
-284-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:141:13-95
-285            android:configChanges="orientation|screenSize"
-285-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:142:13-59
-286            android:label="@string/edit_analog_input_devices_activity"
-286-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:143:13-71
-287            android:windowSoftInputMode="stateHidden|adjustResize" >
-287-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:144:13-67
-288        </activity>
-289        <activity
-289-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:146:9-151:20
-290            android:name="com.qualcomm.ftccommon.configuration.EditDigitalDevicesActivity"
-290-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:147:13-91
-291            android:configChanges="orientation|screenSize"
-291-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:148:13-59
-292            android:label="@string/edit_digital_devices_activity"
-292-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:149:13-66
-293            android:windowSoftInputMode="stateHidden|adjustResize" >
-293-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:150:13-67
-294        </activity>
-295        <activity
-295-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:152:9-157:20
-296            android:name="com.qualcomm.ftccommon.configuration.EditDigitalDevicesActivityLynx"
-296-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:153:13-95
-297            android:configChanges="orientation|screenSize"
-297-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:154:13-59
-298            android:label="@string/edit_digital_devices_activity_lynx"
-298-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:155:13-71
-299            android:windowSoftInputMode="stateHidden|adjustResize" >
-299-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:156:13-67
-300        </activity>
-301        <activity
-301-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:158:9-163:20
-302            android:name="com.qualcomm.ftccommon.configuration.EditI2cDevicesActivity"
-302-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:159:13-87
-303            android:configChanges="orientation|screenSize"
-303-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:160:13-59
-304            android:label="@string/edit_i2c_devices_activity"
-304-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:161:13-62
-305            android:windowSoftInputMode="stateHidden|adjustResize" >
-305-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:162:13-67
-306        </activity>
-307        <activity
-307-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:164:9-169:20
-308            android:name="com.qualcomm.ftccommon.configuration.EditI2cDevicesActivityLynx"
-308-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:165:13-91
-309            android:configChanges="orientation|screenSize"
-309-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:166:13-59
-310            android:label="@string/edit_i2c_devices_activity"
-310-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:167:13-62
-311            android:windowSoftInputMode="stateHidden|adjustResize" >
-311-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:168:13-67
-312        </activity>
-313        <activity
-313-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:170:9-175:20
-314            android:name="com.qualcomm.ftccommon.configuration.EditEthernetOverUsbActivity"
-314-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:171:13-92
-315            android:configChanges="orientation|screenSize"
-315-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:172:13-59
-316            android:label="@string/edit_ethernet_devices_activity"
-316-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:173:13-67
-317            android:windowSoftInputMode="stateHidden|adjustResize" >
-317-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:174:13-67
-318        </activity> <!-- A service that will auto-restart the robot controller if it crashes (if it's supposed to) -->
-319        <service
-319-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:178:9-180:38
-320            android:name="org.firstinspires.ftc.ftccommon.internal.FtcRobotControllerWatchdogService"
-320-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:179:13-102
-321            android:enabled="true" />
-321-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:180:13-35
-322
-323        <activity
-323-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:18:9-22:20
-324            android:name="org.firstinspires.inspection.DsInspectionActivity"
-324-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:19:13-77
-325            android:configChanges="orientation|screenSize"
-325-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:20:13-59
-326            android:label="@string/inspection_activity" >
-326-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:21:13-56
-327        </activity>
-328        <activity
-328-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:23:9-27:20
-329            android:name="org.firstinspires.inspection.RcInspectionActivity"
-329-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:24:13-77
-330            android:configChanges="orientation|screenSize"
-330-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:25:13-59
-331            android:label="@string/inspection_activity" >
-331-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:26:13-56
-332        </activity>
-333        <!--
-334    Needed to support sending logs from log viewer on Nougat and later.
-335    Note: DON'T need to shift meta-data to 'androidx' from 'android.support.FILE_PROVIDER_PATHS'
-336        -->
-337        <provider
-337-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:91:9-99:20
-338            android:name="androidx.core.content.FileProvider"
-338-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:92:13-62
-339            android:authorities="com.qualcomm.ftcrobotcontroller.provider"
-339-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:93:13-60
-340            android:exported="false"
-340-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:94:13-37
-341            android:grantUriPermissions="true" >
-341-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:95:13-47
-342            <meta-data
-342-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:96:13-98:63
-343                android:name="android.support.FILE_PROVIDER_PATHS"
-343-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:97:17-67
-344                android:resource="@xml/file_provider_paths" />
-344-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:98:17-60
-345        </provider> <!-- Service that keeps desktop folders up to date with respect to actual phone file system contents -->
-346        <service
-346-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:102:9-104:38
-347            android:name="org.firstinspires.ftc.robotcore.internal.files.MediaTransferProtocolMonitorService"
-347-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:103:13-110
-348            android:enabled="true" />
-348-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:104:13-35
-349
-350        <meta-data
-350-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:106:9-108:41
-351            android:name="autoStartService.org.firstinspires.ftc.robotcore.internal.files.MediaTransferProtocolMonitorService"
-351-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:107:13-127
-352            android:value="BOTH|1000" /> <!-- Service that provides build services for OnBotJava -->
-352-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:108:13-38
-353        <service
-353-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:111:9-113:38
-354            android:name="org.firstinspires.ftc.onbotjava.OnBotJavaService"
-354-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:112:13-76
-355            android:enabled="true" />
-355-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:113:13-35
-356
-357        <meta-data
-357-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:115:9-117:39
-358            android:name="autoStartService.org.firstinspires.ftc.onbotjava.OnBotJavaService"
-358-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:116:13-93
-359            android:value="RC|2000" />
-359-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:117:13-36
-360
-361        <receiver
-361-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:119:9-126:20
-362            android:name="org.firstinspires.ftc.robotserver.internal.webserver.controlhubupdater.ChUpdaterCommManager$ChUpdaterBroadcastReceiver"
-362-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:120:13-146
-363            android:exported="true"
-363-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:121:13-36
-364            android:permission="android.permission.INSTALL_PACKAGES" >
-364-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:122:13-69
-365            <intent-filter>
-365-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:123:13-125:29
-366                <action android:name="com.revrobotics.controlhubupdater.broadcast.RESULT_BROADCAST" />
-366-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:124:17-103
-366-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:124:25-100
-367            </intent-filter>
-368        </receiver>
-369
-370        <activity
-370-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
-371            android:name="com.journeyapps.barcodescanner.CaptureActivity"
-371-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
-372            android:clearTaskOnLaunch="true"
-372-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
-373            android:screenOrientation="sensorLandscape"
-373-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
-374            android:stateNotNeeded="true"
-374-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
-375            android:theme="@style/zxing_CaptureTheme"
-375-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
-376            android:windowSoftInputMode="stateAlwaysHidden" />
-376-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
-377    </application>
-378
-379</manifest>
+110        android:testOnly="true"
+111        android:theme="@style/AppThemeRedRC"
+111-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:17:9-45
+112        android:usesCleartextTraffic="true" > <!-- Indicates to the ControlHubUpdater what the latest version of the Control Hub is that this app supports -->
+112-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:9-44
+113        <meta-data
+113-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:9-23:33
+114            android:name="org.firstinspires.latestSupportedControlHubVersion"
+114-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:13-78
+115            android:value="1" /> <!-- The main robot controller activity -->
+115-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:23:13-30
+116        <activity
+116-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:26:9-37:20
+117            android:name="org.firstinspires.ftc.robotcontroller.internal.PermissionValidatorWrapper"
+117-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:27:13-101
+118            android:configChanges="orientation|screenSize"
+118-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:13-59
+119            android:label="@string/app_name"
+119-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:13-45
+120            android:launchMode="singleTask"
+120-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:13-44
+121            android:screenOrientation="fullUser" >
+121-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:13-49
+122            <intent-filter>
+122-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:32:13-36:29
+123                <category android:name="android.intent.category.LAUNCHER" />
+123-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:33:17-77
+123-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:33:27-74
+124
+125                <action android:name="android.intent.action.MAIN" />
+125-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:35:17-69
+125-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:35:25-66
+126            </intent-filter>
+127        </activity>
+128        <activity
+128-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:38:9-56:20
+129            android:name="org.firstinspires.ftc.robotcontroller.internal.FtcRobotControllerActivity"
+129-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:39:13-101
+130            android:configChanges="orientation|screenSize"
+130-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:40:13-59
+131            android:label="@string/app_name"
+131-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:41:13-45
+132            android:launchMode="singleTask"
+132-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:42:13-44
+133            android:screenOrientation="fullUser" >
+133-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:43:13-49
+134            <intent-filter>
+134-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:44:13-46:29
+135                <action android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED" />
+135-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:17-90
+135-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:25-87
+136            </intent-filter>
+137
+138            <meta-data
+138-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:48:13-50:57
+139                android:name="android.hardware.usb.action.USB_DEVICE_ATTACHED"
+139-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:49:17-79
+140                android:resource="@xml/device_filter" />
+140-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:50:17-54
+141
+142            <!-- org.firstinspires.main.entry indicates that this app is compatible with the Dragonboard Control Hub -->
+143            <meta-data
+143-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:53:13-55:40
+144                android:name="org.firstinspires.main.entry"
+144-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:54:17-60
+145                android:value="true" />
+145-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:55:17-37
+146        </activity> <!-- The robot controller service in which most of the robot functionality is managed -->
+147        <service
+147-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:59:9-61:38
+148            android:name="com.qualcomm.ftccommon.FtcRobotControllerService"
+148-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:60:13-76
+149            android:enabled="true" /> <!-- Assistant that autostarts the robot controller on android boot (if it's supposed to) -->
+149-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:61:13-35
+150        <receiver
+150-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:64:9-75:20
+151            android:name="org.firstinspires.ftc.ftccommon.internal.RunOnBoot"
+151-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:65:13-78
+152            android:enabled="true"
+152-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:66:13-35
+153            android:exported="true"
+153-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:67:13-36
+154            android:permission="android.permission.RECEIVE_BOOT_COMPLETED" >
+154-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:68:13-75
+155            <intent-filter>
+155-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:69:13-74:29
+156                <category android:name="android.intent.category.DEFAULT" />
+156-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:70:17-76
+156-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:70:27-73
+157
+158                <action android:name="android.intent.action.BOOT_COMPLETED" />
+158-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:72:17-79
+158-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:72:25-76
+159                <action android:name="android.intent.action.QUICKBOOT_POWERON" />
+159-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:73:17-82
+159-->[:FtcRobotController] C:\Users\pfish\StudioProjects\ZAGA_Robotics_Teamcode\FtcRobotController\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:73:25-79
+160            </intent-filter>
+161        </receiver>
+162
+163        <activity
+163-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:17:9-21:20
+164            android:name="org.firstinspires.ftc.ftccommon.internal.ProgramAndManageActivity"
+164-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:18:13-93
+165            android:configChanges="orientation|screenSize"
+165-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:19:13-59
+166            android:label="@string/program_and_manage_activity" >
+166-->[org.firstinspires.ftc:Blocks:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\361abb6a221215d8d0b2477242fb34a4\workspace\transformed\Blocks-12.0.0\AndroidManifest.xml:20:13-64
+167        </activity>
+168        <activity
+168-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:24:9-28:47
+169            android:name="com.qualcomm.ftccommon.StackTraceActivity"
+169-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:25:13-69
+170            android:configChanges="orientation|screenSize"
+170-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:26:13-59
+171            android:exported="true"
+171-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:27:13-36
+172            android:launchMode="singleTask" />
+172-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:28:13-44
+173        <activity
+173-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:29:9-33:20
+174            android:name="com.qualcomm.ftccommon.FtcRobotControllerSettingsActivity"
+174-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:30:13-85
+175            android:exported="true"
+175-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:31:13-36
+176            android:label="@string/settings_activity" >
+176-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:32:13-54
+177        </activity>
+178        <activity
+178-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:34:9-39:20
+179            android:name="com.qualcomm.ftccommon.configuration.FtcLoadFileActivity"
+179-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:35:13-84
+180            android:configChanges="orientation|screenSize"
+180-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:36:13-59
+181            android:exported="true"
+181-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:37:13-36
+182            android:label="@string/configure_activity" >
+182-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:38:13-55
+183        </activity>
+184        <activity
+184-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:40:9-45:20
+185            android:name="com.qualcomm.ftccommon.configuration.ConfigureFromTemplateActivity"
+185-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:41:13-94
+186            android:configChanges="orientation|screenSize"
+186-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:42:13-59
+187            android:exported="true"
+187-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:43:13-36
+188            android:label="@string/title_activity_configfromtemplate" >
+188-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:44:13-70
+189        </activity>
+190        <activity
+190-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:46:9-51:20
+191            android:name="com.qualcomm.ftccommon.ViewLogsActivity"
+191-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:47:13-67
+192            android:configChanges="orientation|screenSize"
+192-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:48:13-59
+193            android:exported="true"
+193-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:49:13-36
+194            android:label="@string/view_logs_activity" >
+194-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:50:13-55
+195        </activity>
+196        <activity
+196-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:52:9-56:20
+197            android:name="com.qualcomm.ftccommon.configuration.FtcConfigurationActivity"
+197-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:53:13-89
+198            android:configChanges="orientation|screenSize"
+198-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:54:13-59
+199            android:label="@string/app_name" >
+199-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:55:13-45
+200        </activity>
+201        <activity
+201-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:57:9-61:20
+202            android:name="com.qualcomm.ftccommon.configuration.ConfigurationTreeActivity"
+202-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:58:13-90
+203            android:configChanges="orientation|screenSize"
+203-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:59:13-59
+204            android:label="@string/title_activity_config_tree" >
+204-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:60:13-63
+205        </activity>
+206        <activity
+206-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:62:9-66:20
+207            android:name="com.qualcomm.ftccommon.configuration.FtcNewFileActivity"
+207-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:63:13-83
+208            android:configChanges="orientation|screenSize"
+208-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:64:13-59
+209            android:label="@string/app_name" >
+209-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:65:13-45
+210        </activity>
+211        <activity
+211-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:67:9-71:20
+212            android:name="com.qualcomm.ftccommon.FtcAdvancedRCSettingsActivity"
+212-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:68:13-80
+213            android:exported="true"
+213-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:69:13-36
+214            android:label="@string/titleAdvancedRCSettings" >
+214-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:70:13-60
+215        </activity>
+216        <activity
+216-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:72:9-75:20
+217            android:name="com.qualcomm.ftccommon.FtcLynxFirmwareUpdateActivity"
+217-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:73:13-80
+218            android:exported="true" >
+218-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:74:13-36
+219        </activity>
+220        <activity
+220-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:76:9-79:20
+221            android:name="com.qualcomm.ftccommon.FtcLynxModuleAddressUpdateActivity"
+221-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:77:13-85
+222            android:exported="true" >
+222-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:78:13-36
+223        </activity>
+224        <activity
+224-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:80:9-84:20
+225            android:name="com.qualcomm.ftccommon.FtcWifiDirectChannelSelectorActivity"
+225-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:81:13-87
+226            android:exported="true"
+226-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:82:13-36
+227            android:label="@string/title_activity_wifi_channel_selector" >
+227-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:83:13-73
+228        </activity>
+229        <activity
+229-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:85:9-89:20
+230            android:name="com.qualcomm.ftccommon.FtcWifiDirectRememberedGroupsActivity"
+230-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:86:13-88
+231            android:exported="true"
+231-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:87:13-36
+232            android:label="@string/title_activity_wifi_remembered_groups_editor" >
+232-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:88:13-81
+233        </activity>
+234        <activity
+234-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:90:9-93:20
+235            android:name="com.qualcomm.ftccommon.AboutActivity"
+235-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:91:13-64
+236            android:label="@string/about_activity" >
+236-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:92:13-51
+237        </activity>
+238        <activity
+238-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:94:9-97:20
+239            android:name="com.qualcomm.ftccommon.FtcAboutActivity"
+239-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:95:13-67
+240            android:label="@string/ftc_about_activity" >
+240-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:96:13-55
+241        </activity>
+242        <activity
+242-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:98:9-103:20
+243            android:name="com.qualcomm.ftccommon.configuration.EditSwapUsbDevices"
+243-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:99:13-83
+244            android:configChanges="orientation|screenSize"
+244-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:100:13-59
+245            android:label="@string/edit_swap_devices_activity"
+245-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:101:13-63
+246            android:windowSoftInputMode="stateHidden" >
+246-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:102:13-54
+247        </activity>
+248        <activity
+248-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:104:9-109:20
+249            android:name="com.qualcomm.ftccommon.configuration.EditMotorListActivity"
+249-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:105:13-86
+250            android:configChanges="orientation|screenSize"
+250-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:106:13-59
+251            android:label="@string/edit_motor_controller_activity"
+251-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:107:13-67
+252            android:windowSoftInputMode="stateHidden" >
+252-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:108:13-54
+253        </activity>
+254        <activity
+254-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:110:9-115:20
+255            android:name="com.qualcomm.ftccommon.configuration.EditServoListActivity"
+255-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:111:13-86
+256            android:configChanges="orientation|screenSize"
+256-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:112:13-59
+257            android:label="@string/edit_servo_controller_activity"
+257-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:113:13-67
+258            android:windowSoftInputMode="stateHidden|adjustResize" >
+258-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:114:13-67
+259        </activity>
+260        <activity
+260-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:116:9-121:20
+261            android:name="com.qualcomm.ftccommon.configuration.EditLynxModuleActivity"
+261-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:117:13-87
+262            android:configChanges="orientation|screenSize"
+262-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:118:13-59
+263            android:label="@string/edit_lynx_module_controller_activity"
+263-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:119:13-73
+264            android:windowSoftInputMode="stateHidden|adjustResize" >
+264-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:120:13-67
+265        </activity>
+266        <activity
+266-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:122:9-127:20
+267            android:name="com.qualcomm.ftccommon.configuration.EditLynxUsbDeviceActivity"
+267-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:123:13-90
+268            android:configChanges="orientation|screenSize"
+268-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:124:13-59
+269            android:label="@string/edit_lynx_usb_device_activity"
+269-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:125:13-66
+270            android:windowSoftInputMode="stateHidden|adjustResize" >
+270-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:126:13-67
+271        </activity>
+272        <activity
+272-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:128:9-133:20
+273            android:name="com.qualcomm.ftccommon.configuration.EditWebcamActivity"
+273-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:129:13-83
+274            android:configChanges="orientation|screenSize"
+274-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:130:13-59
+275            android:label="@string/edit_webcam_activity"
+275-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:131:13-57
+276            android:windowSoftInputMode="stateHidden|adjustResize" >
+276-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:132:13-67
+277        </activity>
+278        <activity
+278-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:134:9-139:20
+279            android:name="com.qualcomm.ftccommon.configuration.EditPWMDevicesActivity"
+279-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:135:13-87
+280            android:configChanges="orientation|screenSize"
+280-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:136:13-59
+281            android:label="@string/edit_pwm_devices_activity"
+281-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:137:13-62
+282            android:windowSoftInputMode="stateHidden|adjustResize" >
+282-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:138:13-67
+283        </activity>
+284        <activity
+284-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:140:9-145:20
+285            android:name="com.qualcomm.ftccommon.configuration.EditAnalogInputDevicesActivity"
+285-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:141:13-95
+286            android:configChanges="orientation|screenSize"
+286-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:142:13-59
+287            android:label="@string/edit_analog_input_devices_activity"
+287-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:143:13-71
+288            android:windowSoftInputMode="stateHidden|adjustResize" >
+288-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:144:13-67
+289        </activity>
+290        <activity
+290-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:146:9-151:20
+291            android:name="com.qualcomm.ftccommon.configuration.EditDigitalDevicesActivity"
+291-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:147:13-91
+292            android:configChanges="orientation|screenSize"
+292-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:148:13-59
+293            android:label="@string/edit_digital_devices_activity"
+293-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:149:13-66
+294            android:windowSoftInputMode="stateHidden|adjustResize" >
+294-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:150:13-67
+295        </activity>
+296        <activity
+296-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:152:9-157:20
+297            android:name="com.qualcomm.ftccommon.configuration.EditDigitalDevicesActivityLynx"
+297-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:153:13-95
+298            android:configChanges="orientation|screenSize"
+298-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:154:13-59
+299            android:label="@string/edit_digital_devices_activity_lynx"
+299-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:155:13-71
+300            android:windowSoftInputMode="stateHidden|adjustResize" >
+300-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:156:13-67
+301        </activity>
+302        <activity
+302-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:158:9-163:20
+303            android:name="com.qualcomm.ftccommon.configuration.EditI2cDevicesActivity"
+303-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:159:13-87
+304            android:configChanges="orientation|screenSize"
+304-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:160:13-59
+305            android:label="@string/edit_i2c_devices_activity"
+305-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:161:13-62
+306            android:windowSoftInputMode="stateHidden|adjustResize" >
+306-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:162:13-67
+307        </activity>
+308        <activity
+308-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:164:9-169:20
+309            android:name="com.qualcomm.ftccommon.configuration.EditI2cDevicesActivityLynx"
+309-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:165:13-91
+310            android:configChanges="orientation|screenSize"
+310-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:166:13-59
+311            android:label="@string/edit_i2c_devices_activity"
+311-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:167:13-62
+312            android:windowSoftInputMode="stateHidden|adjustResize" >
+312-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:168:13-67
+313        </activity>
+314        <activity
+314-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:170:9-175:20
+315            android:name="com.qualcomm.ftccommon.configuration.EditEthernetOverUsbActivity"
+315-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:171:13-92
+316            android:configChanges="orientation|screenSize"
+316-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:172:13-59
+317            android:label="@string/edit_ethernet_devices_activity"
+317-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:173:13-67
+318            android:windowSoftInputMode="stateHidden|adjustResize" >
+318-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:174:13-67
+319        </activity> <!-- A service that will auto-restart the robot controller if it crashes (if it's supposed to) -->
+320        <service
+320-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:178:9-180:38
+321            android:name="org.firstinspires.ftc.ftccommon.internal.FtcRobotControllerWatchdogService"
+321-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:179:13-102
+322            android:enabled="true" />
+322-->[org.firstinspires.ftc:FtcCommon:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\dad254e52d27ed09cf77d54daabd69a1\workspace\transformed\FtcCommon-12.0.0\AndroidManifest.xml:180:13-35
+323
+324        <activity
+324-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:18:9-22:20
+325            android:name="org.firstinspires.inspection.DsInspectionActivity"
+325-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:19:13-77
+326            android:configChanges="orientation|screenSize"
+326-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:20:13-59
+327            android:label="@string/inspection_activity" >
+327-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:21:13-56
+328        </activity>
+329        <activity
+329-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:23:9-27:20
+330            android:name="org.firstinspires.inspection.RcInspectionActivity"
+330-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:24:13-77
+331            android:configChanges="orientation|screenSize"
+331-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:25:13-59
+332            android:label="@string/inspection_activity" >
+332-->[org.firstinspires.ftc:Inspection:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\35555f32a075b99488923dd911af52ca\workspace\transformed\Inspection-12.0.0\AndroidManifest.xml:26:13-56
+333        </activity>
+334        <!--
+335    Needed to support sending logs from log viewer on Nougat and later.
+336    Note: DON'T need to shift meta-data to 'androidx' from 'android.support.FILE_PROVIDER_PATHS'
+337        -->
+338        <provider
+338-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:91:9-99:20
+339            android:name="androidx.core.content.FileProvider"
+339-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:92:13-62
+340            android:authorities="com.qualcomm.ftcrobotcontroller.provider"
+340-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:93:13-60
+341            android:exported="false"
+341-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:94:13-37
+342            android:grantUriPermissions="true" >
+342-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:95:13-47
+343            <meta-data
+343-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:96:13-98:63
+344                android:name="android.support.FILE_PROVIDER_PATHS"
+344-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:97:17-67
+345                android:resource="@xml/file_provider_paths" />
+345-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:98:17-60
+346        </provider> <!-- Service that keeps desktop folders up to date with respect to actual phone file system contents -->
+347        <service
+347-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:102:9-104:38
+348            android:name="org.firstinspires.ftc.robotcore.internal.files.MediaTransferProtocolMonitorService"
+348-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:103:13-110
+349            android:enabled="true" />
+349-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:104:13-35
+350
+351        <meta-data
+351-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:106:9-108:41
+352            android:name="autoStartService.org.firstinspires.ftc.robotcore.internal.files.MediaTransferProtocolMonitorService"
+352-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:107:13-127
+353            android:value="BOTH|1000" /> <!-- Service that provides build services for OnBotJava -->
+353-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:108:13-38
+354        <service
+354-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:111:9-113:38
+355            android:name="org.firstinspires.ftc.onbotjava.OnBotJavaService"
+355-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:112:13-76
+356            android:enabled="true" />
+356-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:113:13-35
+357
+358        <meta-data
+358-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:115:9-117:39
+359            android:name="autoStartService.org.firstinspires.ftc.onbotjava.OnBotJavaService"
+359-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:116:13-93
+360            android:value="RC|2000" />
+360-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:117:13-36
+361
+362        <receiver
+362-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:119:9-126:20
+363            android:name="org.firstinspires.ftc.robotserver.internal.webserver.controlhubupdater.ChUpdaterCommManager$ChUpdaterBroadcastReceiver"
+363-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:120:13-146
+364            android:exported="true"
+364-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:121:13-36
+365            android:permission="android.permission.INSTALL_PACKAGES" >
+365-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:122:13-69
+366            <intent-filter>
+366-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:123:13-125:29
+367                <action android:name="com.revrobotics.controlhubupdater.broadcast.RESULT_BROADCAST" />
+367-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:124:17-103
+367-->[org.firstinspires.ftc:RobotCore:12.0.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\eaebef3b76c7a936b6670ece7b5222a6\workspace\transformed\RobotCore-12.0.0\AndroidManifest.xml:124:25-100
+368            </intent-filter>
+369        </receiver>
+370
+371        <activity
+371-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+372            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+372-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+373            android:clearTaskOnLaunch="true"
+373-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+374            android:screenOrientation="sensorLandscape"
+374-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+375            android:stateNotNeeded="true"
+375-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+376            android:theme="@style/zxing_CaptureTheme"
+376-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+377            android:windowSoftInputMode="stateAlwaysHidden" />
+377-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\pfish\.gradle\caches\9.1.0\transforms\426c9d58e3babdc965e5ee1f7b49b81c\workspace\transformed\zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+378    </application>
+379
+380</manifest>

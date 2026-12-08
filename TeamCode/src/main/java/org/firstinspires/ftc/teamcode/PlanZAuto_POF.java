@@ -5,11 +5,11 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-@Autonomous(name = "BIOBUZZ Drive Only")
-public class DriveOnlyAuto extends LinearOpMode
+@Autonomous(name = "PlanZAuto-POF")
+public class PlanZAuto_POF extends LinearOpMode
 {
     private static final double FORWARD_INCHES = 4.0;
-    private static final double LEFT_INCHES = 12.0;
+    private static final double LEFT_INCHES = 24.0;
     private static final double DRIVE_POWER = 0.25;
     private static final double MOVE_TIMEOUT_SECONDS = 5.0;
     private static final int TOLERANCE_TICKS = 10;
