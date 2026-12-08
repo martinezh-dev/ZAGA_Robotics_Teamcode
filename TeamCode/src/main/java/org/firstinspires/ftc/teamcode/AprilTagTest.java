@@ -50,7 +50,7 @@ public class AprilTagTest extends LinearOpMode
         {
 
             //AprilTagDetection detectedTag = robot.getDetection(targetTag);
-            AprilTagClusterDetection detection = robot.getCluster();
+            AprilTagClusterDetection detection = robot.getCluster("RED SCORING");
             /*
             for(AprilTagDetection detection : detections) {
 

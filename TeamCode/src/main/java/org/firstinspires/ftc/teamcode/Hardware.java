@@ -54,12 +54,7 @@ public class Hardware
 
     public void init(HardwareMap hardwareMap)
     {
-        // Initialize the hardware variables
-        //Motors
-        frontLeft = hardwareMap.get(DcMotor.class, "front_left");
-        backLeft = hardwareMap.get(DcMotor.class, "back_left");
-        frontRight = hardwareMap.get(DcMotor.class, "front_right");
-        backRight = hardwareMap.get(DcMotor.class, "back_right");
+        initDrive(hardwareMap);
 
         // Activity motors
         ballBlaster = hardwareMap.get(DcMotor.class, "ballShooter");
@@ -69,12 +64,6 @@ public class Hardware
         whacker = hardwareMap.get(Servo.class, "whacker");
 
         goon = hardwareMap.get(DcMotor.class, "goon");
-        // Initialize direction of motors
-        frontLeft.setDirection(DcMotor.Direction.REVERSE);
-        backLeft.setDirection(DcMotor.Direction.REVERSE);
-        frontRight.setDirection(DcMotor.Direction.FORWARD);
-        backRight.setDirection(DcMotor.Direction.FORWARD);
-
         ballBlaster.setDirection(DcMotor.Direction.FORWARD);
         intake1.setDirection(DcMotor.Direction.REVERSE);
         intake2.setDirection(DcMotor.Direction.REVERSE);
@@ -90,6 +79,19 @@ public class Hardware
                 .addProcessor(aprilTag)
                 .build();
     }*/
+
+    DcMotor[] initDrive(HardwareMap hardwareMap)
+    {
+        frontLeft = hardwareMap.get(DcMotor.class, "front_left");
+        backLeft = hardwareMap.get(DcMotor.class, "back_left");
+        frontRight = hardwareMap.get(DcMotor.class, "front_right");
+        backRight = hardwareMap.get(DcMotor.class, "back_right");
+        frontLeft.setDirection(DcMotor.Direction.REVERSE);
+        backLeft.setDirection(DcMotor.Direction.REVERSE);
+        frontRight.setDirection(DcMotor.Direction.FORWARD);
+        backRight.setDirection(DcMotor.Direction.FORWARD);
+        return new DcMotor[] {frontLeft, frontRight, backLeft, backRight};
+    }
 
     public void motors(double vertical, double horizontal, double rotation)
     {
