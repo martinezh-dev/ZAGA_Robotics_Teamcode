@@ -231,6 +231,8 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
                 telemetry.addData("\n>","Drive using joysticks to find valid target\n");
             }
 
+            telemetry.addData("targetFound", ": %b", targetFound);
+
             // If Left Bumper is being pressed, AND we have found the desired target, Drive to target Automatically .
             if (targetFound) {
 
@@ -255,7 +257,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
             telemetry.update();
 
             // Apply desired axes motions to the drivetrain.
-            robot.motors(drive, strafe, turn);
+            robot.motors(-drive, -strafe, turn);
             sleep(10);
         }
     }

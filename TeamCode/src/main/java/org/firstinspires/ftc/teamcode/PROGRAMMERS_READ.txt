@@ -1,0 +1,16 @@
+Whenever we upload code to the robot, Android Studio needs to build the project. To do this, it needs an SDK,
+or software development kit. A file names "local.properties" stores information about where Android Studio
+can find the proper SDK. This path is different for each programmer. To find yours use the following guide:
+
+For Windows:
+check C:Users/*YOUR USER*/AppData/Local/Android/Sdk
+
+For Mac:
+
+check /Users/*YOUR USER*/Library/Android/sdk
+
+For other systems:
+
+look through your files for folders of similar descriptions as the ones listed above.
+The sdk should be stored in some kind of app-data repository, specific to android,
+and likely is named something like "SDK"
