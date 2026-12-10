@@ -46,7 +46,7 @@ public class Hardware
     private DcMotor intake1;
     private DcMotor intake2;
 
-    private Servo whacker;
+    private DcMotor whacker;
 
     private DcMotor goon;
 
@@ -61,7 +61,12 @@ public class Hardware
         intake1 = hardwareMap.get(DcMotor.class, "intake1");
         intake2 = hardwareMap.get(DcMotor.class, "intake2");
 
-        whacker = hardwareMap.get(Servo.class, "whacker");
+        whacker = hardwareMap.get(DcMotor.class, "whacker");
+        // 1. Reset the encoder to 0 during initialization (optional, otherwise it holds its last value)
+        whacker.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
+
+// 2. Set the motor to a running mode (encoders still track position in RUN_WITHOUT_ENCODER)
+        whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
         goon = hardwareMap.get(DcMotor.class, "goon");
         ballBlaster.setDirection(DcMotor.Direction.FORWARD);
@@ -93,6 +98,11 @@ public class Hardware
         return new DcMotor[] {frontLeft, frontRight, backLeft, backRight};
     }
 
+    public DcMotor getWhacker()
+    {
+        return whacker;
+    }
+
     public void motors(double vertical, double horizontal, double rotation)
     {
         double max;
@@ -122,23 +132,6 @@ public class Hardware
         frontRight.setPower(rightFrontPower);
         backLeft.setPower(leftBackPower);
         backRight.setPower(rightBackPower);
-    }
-
-    public void whack(int value)
-    {
-        whacker.setPosition(value);
-    }
-
-    public void switchDirection()
-    {
-        if(whacker.getDirection() == Servo.Direction.FORWARD)
-        {
-            whacker.setDirection(Servo.Direction.REVERSE);
-        }
-        else
-        {
-            whacker.setDirection(Servo.Direction.FORWARD);
-        }
     }
 
     public void setIntake1(double power)
@@ -205,7 +198,7 @@ public class Hardware
     {
         double[] ret = {frontLeft.getPower(), frontRight.getPower(),
                 backLeft.getPower(), backRight.getPower(),
-                intake1.getPower(), ballBlaster.getPower(), whacker.getPosition()};
+                intake1.getPower(), ballBlaster.getPower(), whacker.getPower()};
         return ret;
     }
 
