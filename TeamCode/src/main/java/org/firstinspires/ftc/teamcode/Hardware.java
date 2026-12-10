@@ -48,8 +48,6 @@ public class Hardware
 
     private DcMotor whacker;
 
-    private DcMotor goon;
-
     private Camera webcam;
 
     public void init(HardwareMap hardwareMap)
@@ -68,7 +66,6 @@ public class Hardware
 // 2. Set the motor to a running mode (encoders still track position in RUN_WITHOUT_ENCODER)
         whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
-        goon = hardwareMap.get(DcMotor.class, "goon");
         ballBlaster.setDirection(DcMotor.Direction.FORWARD);
         intake1.setDirection(DcMotor.Direction.REVERSE);
         intake2.setDirection(DcMotor.Direction.REVERSE);
@@ -143,10 +140,6 @@ public class Hardware
         intake2.setPower(power);
     }
 
-    public void goon(double power)
-    {
-        goon.setPower(power);
-    }
     public void setBlaseter(double power)
     {
         ballBlaster.setPower(power);
