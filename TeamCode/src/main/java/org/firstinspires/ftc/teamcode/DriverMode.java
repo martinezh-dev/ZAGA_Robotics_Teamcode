@@ -19,8 +19,9 @@ Gamepad Key:
               Right Stick: Rotational
 
         Gamepad2:
-                Left Trigger: Hold to rev death-wheel output motor
-                Right Stick: Towards the back brings balls into ramp and the death-wheel
+                Left Trigger: Hold to boost one joystick-controlled intake
+                Right Stick Y: Intake 1 which is the triangle intake
+                Left Stick Y: Intake 2 which is the front most intake
 */
 
 public class DriverMode extends LinearOpMode
@@ -33,11 +34,10 @@ public class DriverMode extends LinearOpMode
     private double[] motorVals;
 
     private final double MAX_OUT = 0.85;
-    private final double MAX_IN = 0.65;
+    private final double MAX_IN = 0.95;
+    private static final double INTAKE_DEADZONE = 0.05;
 
     private boolean blasting = false;
-
-    private boolean inputting = false;
 
     private int blasterDir = 1;
 
@@ -57,9 +57,6 @@ public class DriverMode extends LinearOpMode
         // Wait for start and set runtime to 0
         waitForStart();
         runtime.reset();
-
-        //robot.whack(90);
-        robot.goon(-1);
 
         // Runs until opMode is disabled
         while (opModeIsActive())
@@ -122,29 +119,7 @@ public class DriverMode extends LinearOpMode
                 blaster = gamepad2.right_trigger*MAX_OUT * blasterDir;
             }
 
-            if(gamepad2.bWasReleased())
-            {
-                inputting = !inputting;
-            }
-
-
-            double intake1 = gamepad2.right_stick_y * (MAX_IN/3);
-            double intake2 = gamepad2.left_stick_y * (MAX_IN/3);
-
-            if(inputting)
-            {
-                intake1 = MAX_IN/3;
-                intake2 = MAX_IN/3;
-            }
-
-            if(gamepad2.left_trigger_pressed)
-            {
-                intake1 = MAX_IN;
-                intake2 = MAX_IN;
-                blaster /= 3;
-            }
-            robot.setIntake1(intake1);
-            robot.setIntake2(intake2);
+            updateIntakes();
             robot.setBlaseter(blaster);
 
             //Get the current values of the robot's motors for telemetry;
@@ -161,6 +136,28 @@ public class DriverMode extends LinearOpMode
             telemetry.addData("Whacker Position", "%4.2f", motorVals[6]);
             telemetry.update();
         }
-        robot.goon(0);
+    }
+
+    private void updateIntakes()
+    {
+        double rightStick = gamepad2.right_stick_y;
+        double leftStick = gamepad2.left_stick_y;
+        if (Math.abs(rightStick) <= INTAKE_DEADZONE) {
+            rightStick = 0;
+        }
+        if (Math.abs(leftStick) <= INTAKE_DEADZONE) {
+            leftStick = 0;
+        }
+
+        if (!gamepad2.left_trigger_pressed) {
+            robot.setIntake1(rightStick * (MAX_IN * 0.45));
+            robot.setIntake2(leftStick * (MAX_IN * 0.65));
+        } else if (Math.abs(rightStick) >= Math.abs(leftStick)) {
+            robot.setIntake2(0);
+            robot.setIntake1(Math.signum(rightStick) * 0.65);
+        } else {
+            robot.setIntake1(0);
+            robot.setIntake2(Math.signum(leftStick) * 0.65);
+        }
     }
 }
