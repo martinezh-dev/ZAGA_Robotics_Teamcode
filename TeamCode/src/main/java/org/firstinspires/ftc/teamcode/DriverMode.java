@@ -120,7 +120,7 @@ public class DriverMode extends LinearOpMode
             }
 
             updateIntakes();
-            robot.setBlaseter(blaster);
+            robot.setBlaster(blaster);
 
             //Get the current values of the robot's motors for telemetry;
             //[0]: front left [1]: front right [2]: back left [3]: back right

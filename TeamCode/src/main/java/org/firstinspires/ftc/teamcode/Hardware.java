@@ -140,7 +140,7 @@ public class Hardware
         intake2.setPower(power);
     }
 
-    public void setBlaseter(double power)
+    public void setBlaster(double power)
     {
         ballBlaster.setPower(power);
     }
