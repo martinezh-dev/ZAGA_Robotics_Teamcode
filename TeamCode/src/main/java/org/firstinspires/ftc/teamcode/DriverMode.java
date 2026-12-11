@@ -33,7 +33,7 @@ public class DriverMode extends LinearOpMode
     private Hardware robot = new Hardware();
     private double[] motorVals;
 
-    private final double MAX_OUT = 0.85;
+    private final double MAX_OUT = 0.65 ;
     private final double MAX_IN = 0.95;
     private static final double INTAKE_DEADZONE = 0.05;
 
@@ -163,12 +163,9 @@ public class DriverMode extends LinearOpMode
         if (!gamepad2.left_trigger_pressed) {
             robot.setLoader(rightStick * (MAX_IN * 0.45 * 0.5));
             robot.setIntake(leftStick * (MAX_IN * 0.65 * 0.75));
-        } else if (Math.abs(rightStick) >= Math.abs(leftStick)) {
-            robot.setIntake(0);
-            robot.setLoader(Math.signum(rightStick) * 0.65);
         } else {
-            robot.setLoader(0);
-            robot.setIntake(Math.signum(leftStick) * 0.65);
+            robot.setLoader(0.95 * (rightStick/rightStick));
+            robot.setIntake(0.95 * (leftStick/leftStick));
         }
     }
 
