@@ -161,14 +161,14 @@ public class DriverMode extends LinearOpMode
         }
 
         if (!gamepad2.left_trigger_pressed) {
-            robot.setIntake1(rightStick * (MAX_IN * 0.45));
-            robot.setIntake2(leftStick * (MAX_IN * 0.65));
+            robot.setLoader(rightStick * (MAX_IN * 0.45 * 0.5));
+            robot.setIntake(leftStick * (MAX_IN * 0.65 * 0.75));
         } else if (Math.abs(rightStick) >= Math.abs(leftStick)) {
-            robot.setIntake2(0);
-            robot.setIntake1(Math.signum(rightStick) * 0.65);
+            robot.setIntake(0);
+            robot.setLoader(Math.signum(rightStick) * 0.65);
         } else {
-            robot.setIntake1(0);
-            robot.setIntake2(Math.signum(leftStick) * 0.65);
+            robot.setLoader(0);
+            robot.setIntake(Math.signum(leftStick) * 0.65);
         }
     }
 

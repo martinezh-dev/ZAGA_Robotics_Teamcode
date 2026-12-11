@@ -43,8 +43,8 @@ public class Hardware
 
     // Declare ballBlaster
     private DcMotor ballBlaster;
-    private DcMotor intake1;
-    private DcMotor intake2;
+    private DcMotor loader;
+    private DcMotor intake;
 
     private DcMotor whacker;
 
@@ -62,8 +62,8 @@ public class Hardware
 
         // Activity motors
         ballBlaster = hardwareMap.get(DcMotor.class, "ballShooter");
-        intake1 = hardwareMap.get(DcMotor.class, "intake1");
-        intake2 = hardwareMap.get(DcMotor.class, "intake2");
+        loader = hardwareMap.get(DcMotor.class, "intake1");
+        intake = hardwareMap.get(DcMotor.class, "intake2");
 
         whacker = hardwareMap.get(DcMotor.class, "whacker");
         // 1. Reset the encoder to 0 during initialization (optional, otherwise it holds its last value)
@@ -73,8 +73,8 @@ public class Hardware
         whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
 
         ballBlaster.setDirection(DcMotor.Direction.FORWARD);
-        intake1.setDirection(DcMotor.Direction.REVERSE);
-        intake2.setDirection(DcMotor.Direction.REVERSE);
+        loader.setDirection(DcMotor.Direction.REVERSE);
+        intake.setDirection(DcMotor.Direction.REVERSE);
 
         webcam = new Camera();
         webcam.init(hardwareMap);
@@ -155,13 +155,13 @@ public class Hardware
         backRight.setPower(rightBackPower);
     }
 
-    public void setIntake1(double power)
+    public void setLoader(double power)
     {
-        intake1.setPower(power);
+        loader.setPower(power);
     }
-    public void setIntake2(double power)
+    public void setIntake(double power)
     {
-        intake2.setPower(power);
+        intake.setPower(power);
     }
 
     public void setBlaster(double power)
@@ -208,14 +208,14 @@ public class Hardware
     {
         int[] ret = {(int)(100*frontLeft.getPower()), (int)(100*frontRight.getPower()),
                 (int)(100*backLeft.getPower()), (int)(100*backRight.getPower()),
-                (int)(100*intake1.getPower()), (int)(100*ballBlaster.getPower())};
+                (int)(100*loader.getPower()), (int)(100*ballBlaster.getPower())};
         return ret;
     }
     double[] getValsPercise()
     {
         double[] ret = {frontLeft.getPower(), frontRight.getPower(),
                 backLeft.getPower(), backRight.getPower(),
-                intake1.getPower(), ballBlaster.getPower(), whacker.getPower()};
+                loader.getPower(), ballBlaster.getPower(), whacker.getPower()};
         return ret;
     }
 
