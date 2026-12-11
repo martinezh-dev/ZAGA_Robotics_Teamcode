@@ -5,7 +5,7 @@ import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
-@Autonomous(name = "PlanZAuto-POF")
+@Autonomous(name = "4in forward and 24in left(front is intake)-POF")
 public class PlanZAuto_POF extends LinearOpMode
 {
     private static final double FORWARD_INCHES = 4.0;

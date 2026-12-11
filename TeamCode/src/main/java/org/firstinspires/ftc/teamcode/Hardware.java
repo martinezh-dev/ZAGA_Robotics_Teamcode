@@ -46,24 +46,32 @@ public class Hardware
     private DcMotor intake1;
     private DcMotor intake2;
 
-    private Servo whacker;
-
-    private DcMotor goon;
+    private DcMotor whacker;
 
     private Camera webcam;
 
-    public void init(HardwareMap hardwareMap)
+    public void init(HardwareMap hardwareMap, boolean useEncoder)
     {
-        initDrive(hardwareMap);
+        if(useEncoder)
+        {
+            initDriveWithEncoder(hardwareMap);
+        }else
+        {
+            initDrive(hardwareMap);
+        }
 
         // Activity motors
         ballBlaster = hardwareMap.get(DcMotor.class, "ballShooter");
         intake1 = hardwareMap.get(DcMotor.class, "intake1");
         intake2 = hardwareMap.get(DcMotor.class, "intake2");
 
-        whacker = hardwareMap.get(Servo.class, "whacker");
+        whacker = hardwareMap.get(DcMotor.class, "whacker");
+        // 1. Reset the encoder to 0 during initialization (optional, otherwise it holds its last value)
+        whacker.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
 
-        goon = hardwareMap.get(DcMotor.class, "goon");
+// 2. Set the motor to a running mode (encoders still track position in RUN_WITHOUT_ENCODER)
+        whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+
         ballBlaster.setDirection(DcMotor.Direction.FORWARD);
         intake1.setDirection(DcMotor.Direction.REVERSE);
         intake2.setDirection(DcMotor.Direction.REVERSE);
@@ -91,6 +99,29 @@ public class Hardware
         frontRight.setDirection(DcMotor.Direction.FORWARD);
         backRight.setDirection(DcMotor.Direction.FORWARD);
         return new DcMotor[] {frontLeft, frontRight, backLeft, backRight};
+    }
+
+    DcMotor[] initDriveWithEncoder(HardwareMap hardwareMap)
+    {
+        DcMotor[] drive = initDrive(hardwareMap);
+
+        for (int i = 0; i < drive.length; i++)
+        {
+            drive[i].setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+            drive[i].setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        }
+        return drive;
+    }
+
+    DcMotor[] getDrivetrain()
+    {
+        DcMotor[] ret = {frontLeft, backLeft, frontRight, backRight};
+        return ret;
+    }
+
+    public DcMotor getWhacker()
+    {
+        return whacker;
     }
 
     public void motors(double vertical, double horizontal, double rotation)
@@ -124,23 +155,6 @@ public class Hardware
         backRight.setPower(rightBackPower);
     }
 
-    public void whack(int value)
-    {
-        whacker.setPosition(value);
-    }
-
-    public void switchDirection()
-    {
-        if(whacker.getDirection() == Servo.Direction.FORWARD)
-        {
-            whacker.setDirection(Servo.Direction.REVERSE);
-        }
-        else
-        {
-            whacker.setDirection(Servo.Direction.FORWARD);
-        }
-    }
-
     public void setIntake1(double power)
     {
         intake1.setPower(power);
@@ -150,11 +164,7 @@ public class Hardware
         intake2.setPower(power);
     }
 
-    public void goon(double power)
-    {
-        goon.setPower(power);
-    }
-    public void setBlaseter(double power)
+    public void setBlaster(double power)
     {
         ballBlaster.setPower(power);
     }
@@ -205,7 +215,7 @@ public class Hardware
     {
         double[] ret = {frontLeft.getPower(), frontRight.getPower(),
                 backLeft.getPower(), backRight.getPower(),
-                intake1.getPower(), ballBlaster.getPower(), whacker.getPosition()};
+                intake1.getPower(), ballBlaster.getPower(), whacker.getPower()};
         return ret;
     }
 
