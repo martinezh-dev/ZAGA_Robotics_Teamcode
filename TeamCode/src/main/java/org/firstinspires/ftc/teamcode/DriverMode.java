@@ -127,7 +127,7 @@ public class DriverMode extends LinearOpMode
                 blaster = MAX_OUT * blasterDir;
             }
             else {
-                blaster = gamepad2.right_trigger*MAX_OUT * blasterDir;
+                blaster = gamepad2.right_trigger * MAX_OUT * blasterDir;
             }
 
             updateIntakes();
@@ -169,6 +169,16 @@ public class DriverMode extends LinearOpMode
         } else {
             robot.setIntake1(0);
             robot.setIntake2(Math.signum(leftStick) * 0.65);
+        }
+    }
+
+    private void rotate(int degrees)
+    {
+        DcMotor[] drive = robot.getDrivetrain();
+
+        for(int i = 0; i < drive.length; i++)
+        {
+           // drive[i]
         }
     }
 }
