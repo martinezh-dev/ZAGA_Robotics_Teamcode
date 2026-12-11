@@ -4,7 +4,7 @@
             "outputFile": "org.firstinspires.ftc.teamcode.TeamCode-mergeDebugResources-16:/values-watch-v21/values-watch-v21.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\pfish\\.gradle\\caches\\9.1.0\\transforms\\f5d78fbfccb97c1e1fc940e375d0da0e\\workspace\\transformed\\appcompat-1.2.0\\res\\values-watch-v21\\values-watch-v21.xml",
+                    "source": "/Users/hugo/.gradle/caches/9.1.0/transforms/f5d78fbfccb97c1e1fc940e375d0da0e/transformed/appcompat-1.2.0/res/values-watch-v21/values-watch-v21.xml",
                     "from": {
                         "startLines": "2,6,10",
                         "startColumns": "4,4,4",

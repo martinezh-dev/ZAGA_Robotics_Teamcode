@@ -20,7 +20,7 @@ public class SimpleAuto extends LinearOpMode
     @Override
     public void runOpMode() 
     {
-        robot.init(hardwareMap);
+        robot.init(hardwareMap, false);
         
         // Outputs that robot is initialized
         telemetry.addData("Status", "Initialized");

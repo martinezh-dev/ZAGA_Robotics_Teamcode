@@ -38,7 +38,7 @@ public class AprilTagTest extends LinearOpMode
     @Override
     public void runOpMode()
     {
-        robot.init(hardwareMap);
+        robot.init(hardwareMap, false);
 
         telemetry.addData("Robot", " On");
         telemetry.update();
@@ -109,7 +109,6 @@ public class AprilTagTest extends LinearOpMode
 
 
             //Gamepad 2 Settings
-
             if (gamepad2.right_trigger > 0.1) {
                 robot.setBlaseter(1.0);
             }

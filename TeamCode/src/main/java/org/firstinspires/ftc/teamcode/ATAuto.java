@@ -25,7 +25,7 @@ public class ATAuto extends LinearOpMode
     {
 
         robot = new Hardware();
-        robot.init(hardwareMap);
+        robot.init(hardwareMap, false);
 
         telemetry.addData("Type", " Shi");
         telemetry.update();
