@@ -43,6 +43,8 @@ public class DriverMode extends LinearOpMode
 
     private int flipDrive = 1;
 
+    private int deadStop = 1;
+
 
 
     @Override
@@ -87,6 +89,13 @@ public class DriverMode extends LinearOpMode
                 flipDrive *= -1;
             }
 
+            if(gamepad1.b)
+            {
+                deadStop = 0;
+            }
+            else {
+                deadStop = 1;
+            }
             // Test code that powers each motor individually based on gamepad input
             
             /*
@@ -97,7 +106,9 @@ public class DriverMode extends LinearOpMode
             */
 
             // Power wheels
-            robot.motors(vertical * flipDrive, horizontal * flipDrive, rotation);
+            robot.motors(vertical * flipDrive * deadStop,
+                    horizontal * flipDrive * deadStop,
+                    rotation * deadStop);
 
 
 
