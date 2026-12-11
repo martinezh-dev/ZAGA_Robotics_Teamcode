@@ -50,9 +50,15 @@ public class Hardware
 
     private Camera webcam;
 
-    public void init(HardwareMap hardwareMap)
+    public void init(HardwareMap hardwareMap, boolean useEncoder)
     {
-        initDrive(hardwareMap);
+        if(useEncoder)
+        {
+            initDriveWithEncoder(hardwareMap);
+        }else
+        {
+            initDrive(hardwareMap);
+        }
 
         // Activity motors
         ballBlaster = hardwareMap.get(DcMotor.class, "ballShooter");
@@ -93,6 +99,24 @@ public class Hardware
         frontRight.setDirection(DcMotor.Direction.FORWARD);
         backRight.setDirection(DcMotor.Direction.FORWARD);
         return new DcMotor[] {frontLeft, frontRight, backLeft, backRight};
+    }
+
+    DcMotor[] initDriveWithEncoder(HardwareMap hardwareMap)
+    {
+        DcMotor[] drive = initDrive(hardwareMap);
+
+        for (int i = 0; i < drive.length; i++)
+        {
+            drive[i].setZeroPowerBehavior(DcMotor.ZeroPowerBehavior.BRAKE);
+            drive[i].setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+        }
+        return drive;
+    }
+
+    DcMotor[] getDrivetrain()
+    {
+        DcMotor[] ret = {frontLeft, backLeft, frontRight, backRight};
+        return ret;
     }
 
     public DcMotor getWhacker()

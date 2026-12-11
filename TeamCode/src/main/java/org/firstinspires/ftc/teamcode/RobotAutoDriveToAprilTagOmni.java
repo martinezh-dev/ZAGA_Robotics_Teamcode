@@ -142,7 +142,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
         double  turn            = 0;        // Desired turning power/speed (-1 to +1)
 
         robot = new Hardware();
-        robot.init(hardwareMap);
+        robot.init(hardwareMap, false);
 
         webcam = robot.getCamera();
         // Initialize the Apriltag Detection process

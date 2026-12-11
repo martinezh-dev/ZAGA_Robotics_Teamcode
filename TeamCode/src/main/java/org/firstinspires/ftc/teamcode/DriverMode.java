@@ -50,7 +50,7 @@ public class DriverMode extends LinearOpMode
     @Override
     public void runOpMode()
     {
-        robot.init(hardwareMap);
+        robot.init(hardwareMap, true);
 
         // Outputs that robot is initialized
         telemetry.addData("Status", "Initialized");
