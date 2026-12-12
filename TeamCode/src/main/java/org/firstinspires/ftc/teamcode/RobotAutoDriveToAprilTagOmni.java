@@ -128,7 +128,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
     private boolean targetFound  = false;    // Set to true when an AprilTag/Cluster target is detected
     private boolean inRange = false;
     private boolean inBearing = false;
-    private boolean inYaw = false;
+    private boolean inYaw = true;
     private String targetName    = "none";
     private int    targetID      = 0;
     private double targetRange   = 0;
@@ -238,7 +238,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
             telemetry.addData("targetFound", ": %b", targetFound);
 
             // If Left Bumper is being pressed, AND we have found the desired target, Drive to target Automatically .
-            if (targetFound && !inRange && !inYaw && !inBearing) {
+            if (targetFound && !inRange) {
 
                 // Determine heading, range and Yaw (tag image rotation) error so we can use them to control the robot automatically.
                 double  rangeError      = targetRange - DESIRED_DISTANCE;
@@ -246,7 +246,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
                 double  yawError        = targetYaw;
 
                 inRange = (Math.abs(rangeError) <= DESIRED_DISTANCE * RANGE_PERCENT_ERROR);
-                inYaw = (Math.abs(yawError) <= RANGE_PERCENT_ERROR);
+                //inYaw = (Math.abs(yawError) <= RANGE_PERCENT_ERROR);
                 inBearing = (Math.abs(headingError) <= RANGE_PERCENT_ERROR);
 
                 // Use the speed and turn "gains" to calculate how we want the robot to move.
@@ -256,19 +256,19 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
 
                 telemetry.addData("Auto","Drive %5.2f, Strafe %5.2f, Turn %5.2f ", drive, strafe, turn);
                 telemetry.addData("Status>", "inRange: %b, inBearing: %b, inYaw: %b", inRange, inBearing, inYaw);
-                telemetry.update();
 
                 // Apply desired axes motions to the drivetrain.
-                robot.motors(-drive, -strafe, turn);
+                robot.motors(-drive, -strafe, -turn);
                 sleep(10);
             }
-            else if(targetFound)
+            else if(targetFound && inRange)// && inBearing)
             {
+                robot.setBlaster(0.79);
+                sleep(1050);
                 robot.setLoader(0.214);  //Values derived from DriverMode settings
                 robot.setIntake(0.463);
-
-                robot.setBlaster(0.95);
             }
+            telemetry.update();
         }
     }
 

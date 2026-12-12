@@ -124,6 +124,13 @@ public class Hardware
         return whacker;
     }
 
+    public void whack(int ticks)
+    {
+        whacker.setMode(DcMotor.RunMode.RUN_TO_POSITION);
+        whacker.setTargetPosition(ticks);
+        whacker.setPower(0.75);
+    }
+
     public void motors(double vertical, double horizontal, double rotation)
     {
         double max;

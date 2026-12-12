@@ -97,8 +97,8 @@ public class TickTest extends LinearOpMode
             telemetry.addData("Blaster Power", "%4.2f", motorVals[5]);
             telemetry.addData("Intake", "%4.2f", motorVals[4]);
             telemetry.addData("Whacker Position", "%4.2f", motorVals[6]);
-            telemetry.addData("Front Wheels Ticks\n", "L: %4.2f, R: %4.2f", drive[0].getCurrentPosition(), drive[2].getCurrentPosition());
-            telemetry.addData("Back Wheels Ticks\n", "L: %4.2f, R: %4.2f", drive[1].getCurrentPosition(), drive[3].getCurrentPosition());
+            telemetry.addData("Front Wheels Ticks\n", "L: %d, R: %d", drive[0].getCurrentPosition(), drive[2].getCurrentPosition());
+            telemetry.addData("Back Wheels Ticks\n", "L: %d, R: %d", drive[1].getCurrentPosition(), drive[3].getCurrentPosition());
             telemetry.update();
         }
     }

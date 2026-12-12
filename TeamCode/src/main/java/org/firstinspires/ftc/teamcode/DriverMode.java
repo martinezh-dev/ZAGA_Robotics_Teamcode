@@ -27,6 +27,7 @@ Gamepad Key:
 public class DriverMode extends LinearOpMode
 {
 
+    private final double TICKS_PER_DEG = 1200/90;
     // Initialize variable that gives elapsed time
     private ElapsedTime runtime = new ElapsedTime();
 
@@ -36,6 +37,8 @@ public class DriverMode extends LinearOpMode
     private final double MAX_OUT = 0.65 ;
     private final double MAX_IN = 0.95;
     private static final double INTAKE_DEADZONE = 0.05;
+    private static final int TOLERANCE_TICKS = 10;
+    private final int DOWN_TICKS = 0;
 
     private boolean blasting = false;
 
@@ -95,6 +98,24 @@ public class DriverMode extends LinearOpMode
             }
             else {
                 deadStop = 1;
+            }
+
+            if(gamepad1.dpadLeftWasReleased())
+            {
+                rotate(-90);
+            }
+            else if(gamepad1.dpadLeftWasReleased())
+            {
+                rotate(90);
+            }
+
+            if(gamepad1.dpad_up)
+            {
+                robot.whack(0);
+            }
+            else if(gamepad2.dpad_down)
+            {
+                robot.whack(DOWN_TICKS);
             }
             // Test code that powers each motor individually based on gamepad input
             
@@ -172,10 +193,30 @@ public class DriverMode extends LinearOpMode
     private void rotate(int degrees)
     {
         DcMotor[] drive = robot.getDrivetrain();
+        int rotation = distanceTicks("Rotation", degrees, TICKS_PER_DEG);
 
         for(int i = 0; i < drive.length; i++)
         {
-           // drive[i]
+            if(i < 2)
+            {
+                drive[i].setTargetPosition(rotation); //set rotation for positive left wheels
+            }
+            else {
+                drive[i].setTargetPosition(-rotation); //Set rotation for negative right wheels
+            }
+            drive[i].setMode(DcMotor.RunMode.RUN_TO_POSITION);
+            drive[i].setPower(0.5);
         }
+
+    }
+
+    private int distanceTicks(String step, double quantity, double scale)
+    {
+        long ticks = Math.round(quantity * scale);
+        if (ticks <= TOLERANCE_TICKS || ticks > Integer.MAX_VALUE)
+        {
+            throw new IllegalArgumentException(step + " distance out of range: " + ticks + " ticks");
+        }
+        return (int) ticks;
     }
 }
