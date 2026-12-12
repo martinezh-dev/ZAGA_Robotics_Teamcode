@@ -255,6 +255,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
                 strafe = (!inYaw) ? Range.clip(-yawError * STRAFE_GAIN, -MAX_AUTO_STRAFE, MAX_AUTO_STRAFE) : 0;
 
                 telemetry.addData("Auto","Drive %5.2f, Strafe %5.2f, Turn %5.2f ", drive, strafe, turn);
+                telemetry.addData("Status>", "inRange: %b, inBearing: %b, inYaw: %b", inRange, inBearing, inYaw);
                 telemetry.update();
 
                 // Apply desired axes motions to the drivetrain.
