@@ -100,6 +100,7 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
 {
     // Adjust these numbers to suit your robot.
     final double DESIRED_DISTANCE = 58.0; //  this is how close the camera should get to the target (inches)
+    final double RANGE_PERCENT_ERROR = 0.05; //The allowable error for rangefinding
 
     //  Set the GAIN constants to control the relationship between the measured position error, and how much power is
     //  applied to the drive motors to correct the error.
@@ -125,6 +126,9 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
     private AprilTagProcessor aprilTag;              // Used for managing the AprilTag detection process.
 
     private boolean targetFound  = false;    // Set to true when an AprilTag/Cluster target is detected
+    private boolean inRange = false;
+    private boolean inBearing = false;
+    private boolean inYaw = false;
     private String targetName    = "none";
     private int    targetID      = 0;
     private double targetRange   = 0;
@@ -234,31 +238,36 @@ public class RobotAutoDriveToAprilTagOmni extends LinearOpMode
             telemetry.addData("targetFound", ": %b", targetFound);
 
             // If Left Bumper is being pressed, AND we have found the desired target, Drive to target Automatically .
-            if (targetFound) {
+            if (targetFound && !inRange && !inYaw && !inBearing) {
 
                 // Determine heading, range and Yaw (tag image rotation) error so we can use them to control the robot automatically.
                 double  rangeError      = targetRange - DESIRED_DISTANCE;
                 double  headingError    = targetBearing;
                 double  yawError        = targetYaw;
 
+                inRange = (Math.abs(rangeError) <= DESIRED_DISTANCE * RANGE_PERCENT_ERROR);
+                inYaw = (Math.abs(yawError) <= RANGE_PERCENT_ERROR);
+                inBearing = (Math.abs(headingError) <= RANGE_PERCENT_ERROR);
+
                 // Use the speed and turn "gains" to calculate how we want the robot to move.
-                drive  = Range.clip(rangeError * SPEED_GAIN, -MAX_AUTO_SPEED, MAX_AUTO_SPEED);
-                turn   = Range.clip(headingError * TURN_GAIN, -MAX_AUTO_TURN, MAX_AUTO_TURN) ;
-                strafe = Range.clip(-yawError * STRAFE_GAIN, -MAX_AUTO_STRAFE, MAX_AUTO_STRAFE);
+                drive  = (!inRange) ? Range.clip(rangeError * SPEED_GAIN, -MAX_AUTO_SPEED, MAX_AUTO_SPEED) : 0;
+                turn   = (!inBearing) ? Range.clip(headingError * TURN_GAIN, -MAX_AUTO_TURN, MAX_AUTO_TURN) : 0;
+                strafe = (!inYaw) ? Range.clip(-yawError * STRAFE_GAIN, -MAX_AUTO_STRAFE, MAX_AUTO_STRAFE) : 0;
 
                 telemetry.addData("Auto","Drive %5.2f, Strafe %5.2f, Turn %5.2f ", drive, strafe, turn);
-            } else {
-                // drive using manual POV Joystick mode.  Slow things down to make the robot more controlable.
-                drive  = -gamepad1.left_stick_y  / 2.0;  // Reduce drive rate to 50%.
-                strafe = -gamepad1.left_stick_x  / 2.0;  // Reduce strafe rate to 50%.
-                turn   = -gamepad1.right_stick_x / 3.0;  // Reduce turn rate to 33%.
-                telemetry.addData("Manual","Drive %5.2f, Strafe %5.2f, Turn %5.2f ", drive, strafe, turn);
-            }
-            telemetry.update();
+                telemetry.update();
 
-            // Apply desired axes motions to the drivetrain.
-            robot.motors(-drive, -strafe, turn);
-            sleep(10);
+                // Apply desired axes motions to the drivetrain.
+                robot.motors(-drive, -strafe, turn);
+                sleep(10);
+            }
+            else if(targetFound)
+            {
+                robot.setLoader(0.214);  //Values derived from DriverMode settings
+                robot.setIntake(0.463);
+
+                robot.setBlaster(0.95);
+            }
         }
     }
 
