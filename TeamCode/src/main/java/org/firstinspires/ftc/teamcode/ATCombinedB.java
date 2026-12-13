@@ -95,7 +95,7 @@ import java.util.concurrent.TimeUnit;
  *
  */
 
-@Autonomous(name="Omni Drive To AprilTag", group = "Linear OpMode")
+@Autonomous(name="AT Combined B", group = "Linear OpMode")
 //@Disabled
 public class ATCombinedB extends LinearOpMode
 {
