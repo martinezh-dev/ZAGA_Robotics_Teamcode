@@ -196,22 +196,31 @@ public class DriverMode extends LinearOpMode
 
     private void rotate(int degrees)
     {
-        DcMotor[] drive = robot.getDrivetrain();
-        int rotation = distanceTicks("Rotation", degrees, TICKS_PER_DEG);
+       DcMotor[] drive = robot.getDrivetrain();
+       int ticks = distanceTicks("Rotation", degrees, TICKS_PER_DEG);
 
-        for(int i = 0; i < drive.length; i++)
-        {
-            if(i < 2)
-            {
-                drive[i].setTargetPosition(rotation); //set rotation for positive left wheels
-            }
-            else {
-                drive[i].setTargetPosition(-rotation); //Set rotation for negative right wheels
-            }
-            drive[i].setMode(DcMotor.RunMode.RUN_TO_POSITION);
-            drive[i].setPower(0.5);
-        }
-
+       for(int i = 0; i < drive.length; i++)
+       {
+           drive[i].setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
+           drive[i].setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+           if(i < 2)
+           {
+               drive[i].setTargetPosition(ticks);
+           }
+           else
+           {
+               drive[i].setTargetPosition(-ticks);
+           }
+           drive[i].setMode(DcMotor.RunMode.RUN_TO_POSITION);
+           if(i < 2)
+           {
+               drive[i].setPower(0.5);
+           }
+           else
+           {
+               drive[i].setPower(-0.5);
+           }
+       }
     }
 
     private int distanceTicks(String step, double quantity, double scale)

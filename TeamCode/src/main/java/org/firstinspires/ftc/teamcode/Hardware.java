@@ -66,6 +66,7 @@ public class Hardware
         intake = hardwareMap.get(DcMotor.class, "intake2");
 
         whacker = hardwareMap.get(DcMotor.class, "whacker");
+        whacker.setDirection(DcMotorSimple.Direction.FORWARD);
         // 1. Reset the encoder to 0 during initialization (optional, otherwise it holds its last value)
         whacker.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER );
 
@@ -115,7 +116,7 @@ public class Hardware
 
     DcMotor[] getDrivetrain()
     {
-        DcMotor[] ret = {frontLeft, backLeft, frontRight, backRight};
+        DcMotor[] ret = {frontLeft, frontRight, backLeft, backRight};
         return ret;
     }
 
