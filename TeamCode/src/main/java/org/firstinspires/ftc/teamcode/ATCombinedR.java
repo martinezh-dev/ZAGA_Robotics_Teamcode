@@ -113,14 +113,16 @@ public class ATCombinedR extends LinearOpMode
     final double MAX_AUTO_SPEED = 0.5;    //  Clip the approach speed to this max value (adjust for your robot)
     final double MAX_AUTO_STRAFE= 0.5;    //  Clip the strafing speed to this max value (adjust for your robot)
     final double MAX_AUTO_TURN  = 0.3;    //  Clip the turn speed to this max value (adjust for your robot)
-    static final double FORWARD_INCHES = 4.0;
-    private static final double LEFT_INCHES = 24.0;
+    static final double FORWARD_INCHES = -42.0;
+    private static final double LEFT_INCHES = -30.0;
     private static final double DRIVE_POWER = 0.25;
     private static final double MOVE_TIMEOUT_SECONDS = 5.0;
     private static final int TOLERANCE_TICKS = 10;
     // Set each scale from the drivetrain calculation, then tune it on practice tiles.
     private static final double FORWARD_TICKS_PER_INCH = 57.14;
     private static final double STRAFE_TICKS_PER_INCH = 62.85;
+
+    private static final int MAX_TICKS = 1800;
 
     private DcMotor frontLeftDrive = null;  //  Used to control the left front drive wheel
     private DcMotor frontRightDrive = null; //  Used to control the right front drive wheel
@@ -283,11 +285,28 @@ public class ATCombinedR extends LinearOpMode
                 int left = distanceTicks("Left", LEFT_INCHES, STRAFE_TICKS_PER_INCH);
                 int forward = distanceTicks("Forward", FORWARD_INCHES, FORWARD_TICKS_PER_INCH);
 
-                if (move("Forward", forward, forward, forward, forward)
-                        && move("Strafe left", -left, left, left, -left))
+                if(Math.abs(left) > MAX_TICKS)
                 {
-                    reportStatus("Complete");
-                    inAuto = false;
+                    int difference = (int)(0.5 + left/MAX_TICKS);
+                    left /= difference;
+                    for(int i = 0; i < difference; i++)
+                    {
+                        move("left", -left, left, left, -left);
+                    }
+                }
+                else {
+                    move("left", -left, left, left, -left);
+                }
+                if(Math.abs(forward) > MAX_TICKS)
+                {
+                    int difference = (int)(0.5 + forward/MAX_TICKS);
+                    forward /= difference;
+                    for(int i = 0; i < difference; i++)
+                    {
+                        move("Forward", forward, forward, forward, forward);
+                    }
+                }else {
+                    move("Forward", forward, forward, forward, forward);
                 }
             }
             telemetry.update();
@@ -311,6 +330,8 @@ public class ATCombinedR extends LinearOpMode
         for(int i = 0; i < drive.length; i++)
         {
             MOTOR_NAMES[i] = drive[i].getDeviceName();
+            drive[i].setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
+            drive[i].setMode(DcMotor.RunMode.RUN_USING_ENCODER);
         }
         try
         {

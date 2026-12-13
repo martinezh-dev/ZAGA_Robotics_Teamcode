@@ -8,7 +8,7 @@ import com.qualcomm.robotcore.util.ElapsedTime;
 @Autonomous(name = "Plan Z")
 public class PlanZAuto_POF extends LinearOpMode
 {
-    private static final double FORWARD_INCHES = 4.0;
+    private static final double FORWARD_INCHES = 1;
     private static final double LEFT_INCHES = 24.0;
     private static final double DRIVE_POWER = 0.25;
     private static final double MOVE_TIMEOUT_SECONDS = 5.0;

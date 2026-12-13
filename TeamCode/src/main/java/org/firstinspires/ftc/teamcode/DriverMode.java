@@ -9,6 +9,11 @@ import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.Servo;
 import com.qualcomm.robotcore.util.ElapsedTime;
 
+import org.firstinspires.ftc.vision.apriltag.AprilTagClusterDetection;
+import org.firstinspires.ftc.vision.apriltag.AprilTagDetection;
+
+import java.util.List;
+
 @TeleOp(name="DriverMode", group="Linear OpMode")
 
 /*
@@ -34,11 +39,15 @@ public class DriverMode extends LinearOpMode
     private Hardware robot = new Hardware();
     private double[] motorVals;
 
-    private final double MAX_OUT = 0.65 ;
+    private final double MAX_OUT = 0.95 ;
+
+    private double maxPower = 0.75;
     private final double MAX_IN = 0.95;
     private static final double INTAKE_DEADZONE = 0.05;
     private static final int TOLERANCE_TICKS = 10;
     private final int DOWN_TICKS = -115;
+
+    private final int SHOOTING_RANGE_IN = 58;
 
     private boolean blasting = false;
 
@@ -47,6 +56,9 @@ public class DriverMode extends LinearOpMode
     private int flipDrive = 1;
 
     private int deadStop = 1;
+    boolean inRange;
+
+    Camera webcam = null;
 
 
 
@@ -54,6 +66,7 @@ public class DriverMode extends LinearOpMode
     public void runOpMode()
     {
         robot.init(hardwareMap, true);
+        webcam = robot.getCamera();
 
         // Outputs that robot is initialized
         telemetry.addData("Status", "Initialized");
@@ -68,6 +81,16 @@ public class DriverMode extends LinearOpMode
         // Runs until opMode is disabled
         while (opModeIsActive())
         {
+            //AprilTag Tracking Settings
+            AprilTagClusterDetection closestCluster = null;
+            List<AprilTagDetection> detections = webcam.getTags();
+            for(AprilTagDetection detection : detections)
+            {
+                if(detection instanceof AprilTagClusterDetection)
+                {
+
+                }
+            }
 
             double max;
 
@@ -138,6 +161,14 @@ public class DriverMode extends LinearOpMode
 
             //Gamepad 2 Settings
 
+            if(gamepad2.leftBumperWasReleased())
+            {
+                maxPower = Math.max(0, maxPower - 0.05);
+            }else if(gamepad2.rightBumperWasReleased())
+            {
+                maxPower = Math.min(MAX_OUT, maxPower + 0.05);
+            }
+
             double blaster = 0;
             if(gamepad2.aWasReleased())
             {
@@ -148,11 +179,12 @@ public class DriverMode extends LinearOpMode
                 blasting = !blasting;
             }
             if (blasting) {
-                blaster = MAX_OUT * blasterDir;
+                blaster = maxPower * blasterDir;
             }
             else {
-                blaster = gamepad2.right_trigger * MAX_OUT * blasterDir;
+                blaster = gamepad2.right_trigger * maxPower * blasterDir;
             }
+
 
             updateIntakes();
             robot.setBlaster(blaster);
@@ -169,6 +201,7 @@ public class DriverMode extends LinearOpMode
             telemetry.addData("Blaster Power", "%4.2f", motorVals[5]);
             telemetry.addData("Intake", "%4.2f", motorVals[4]);
             telemetry.addData("Whacker Position", "%d", robot.getWhacker().getCurrentPosition());
+            telemetry.addData("Max Power", "%4.2f", maxPower);
             telemetry.update();
         }
         robot.whack(-1);
