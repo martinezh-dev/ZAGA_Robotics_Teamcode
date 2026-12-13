@@ -35,6 +35,9 @@ public class TickTest extends LinearOpMode
 
     private DcMotor[] drive;
 
+    private final double TICKS_PER_DEG = 1200/90;
+    private static final int TOLERANCE_TICKS = 10;
+
     @Override
     public void runOpMode()
     {
@@ -48,6 +51,29 @@ public class TickTest extends LinearOpMode
         // Wait for start and set runtime to 0
         waitForStart();
         runtime.reset();
+
+        DcMotor[] drive = robot.getDrivetrain();
+        int turn = distanceTicks("Rotation", 90, TICKS_PER_DEG);
+        for(int i = 0; i < drive.length; i++)
+        {
+            drive[i].setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
+            drive[i].setMode(DcMotor.RunMode.RUN_USING_ENCODER);
+
+            if(i % 2 == 0)
+            {
+                drive[i].setTargetPosition(turn);
+            }else {
+                drive[i].setTargetPosition(-turn);
+            }
+            drive[i].setMode(DcMotor.RunMode.RUN_TO_POSITION);
+            if(i % 2 == 0)
+            {
+                drive[i].setPower(0.5);
+            }else {
+                drive[i].setPower(-0.5);
+            }
+        }
+        sleep(5000);
 
         // Runs until opMode is disabled
         while (opModeIsActive())
@@ -101,5 +127,15 @@ public class TickTest extends LinearOpMode
             telemetry.addData("Back Wheels Ticks\n", "L: %d, R: %d", drive[1].getCurrentPosition(), drive[3].getCurrentPosition());
             telemetry.update();
         }
+    }
+
+    int distanceTicks(String step, double quantity, double scale)
+    {
+        long ticks = Math.round(quantity * scale);
+        if (ticks <= TOLERANCE_TICKS || ticks > Integer.MAX_VALUE)
+        {
+            throw new IllegalArgumentException(step + " distance out of range: " + ticks + " ticks");
+        }
+        return (int) ticks;
     }
 }

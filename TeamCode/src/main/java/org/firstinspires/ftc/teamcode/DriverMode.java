@@ -102,14 +102,14 @@ public class DriverMode extends LinearOpMode
                 deadStop = 1;
             }
 
-            if(gamepad1.dpadLeftWasReleased())
+            /*if(gamepad1.dpadLeftWasReleased())
             {
                 rotate(-90);
             }
             else if(gamepad1.dpadLeftWasReleased())
             {
                 rotate(90);
-            }
+            }*/
 
             if(gamepad1.yWasReleased())
             {
