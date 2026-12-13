@@ -67,7 +67,7 @@ public class Hardware
 
         whacker = hardwareMap.get(DcMotor.class, "whacker");
         // 1. Reset the encoder to 0 during initialization (optional, otherwise it holds its last value)
-        whacker.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER);
+        whacker.setMode(DcMotor.RunMode.STOP_AND_RESET_ENCODER );
 
 // 2. Set the motor to a running mode (encoders still track position in RUN_WITHOUT_ENCODER)
         whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
@@ -126,9 +126,10 @@ public class Hardware
 
     public void whack(int ticks)
     {
-        whacker.setMode(DcMotor.RunMode.RUN_TO_POSITION);
+        whacker.setMode(DcMotor.RunMode.RUN_USING_ENCODER);
         whacker.setTargetPosition(ticks);
-        whacker.setPower(0.75);
+        whacker.setMode(DcMotor.RunMode.RUN_TO_POSITION);
+        whacker.setPower(0.25 * ticks/Math.abs(ticks));
     }
 
     public void motors(double vertical, double horizontal, double rotation)

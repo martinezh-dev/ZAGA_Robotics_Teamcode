@@ -38,7 +38,7 @@ public class DriverMode extends LinearOpMode
     private final double MAX_IN = 0.95;
     private static final double INTAKE_DEADZONE = 0.05;
     private static final int TOLERANCE_TICKS = 10;
-    private final int DOWN_TICKS = 0;
+    private final int DOWN_TICKS = -115;
 
     private boolean blasting = false;
 
@@ -62,6 +62,8 @@ public class DriverMode extends LinearOpMode
         // Wait for start and set runtime to 0
         waitForStart();
         runtime.reset();
+
+        //robot.whack(-115);
 
         // Runs until opMode is disabled
         while (opModeIsActive())
@@ -109,14 +111,15 @@ public class DriverMode extends LinearOpMode
                 rotate(90);
             }
 
-            if(gamepad1.dpad_up)
+            if(gamepad1.yWasReleased())
             {
-                robot.whack(0);
+                robot.whack(-1);
             }
-            else if(gamepad2.dpad_down)
+            else if(gamepad1.xWasReleased())
             {
                 robot.whack(DOWN_TICKS);
             }
+
             // Test code that powers each motor individually based on gamepad input
             
             /*
@@ -165,9 +168,10 @@ public class DriverMode extends LinearOpMode
             telemetry.addData("Back  Left/Right", "%4.2f, %4.2f", motorVals[2], motorVals[3]);
             telemetry.addData("Blaster Power", "%4.2f", motorVals[5]);
             telemetry.addData("Intake", "%4.2f", motorVals[4]);
-            telemetry.addData("Whacker Position", "%4.2f", motorVals[6]);
+            telemetry.addData("Whacker Position", "%d", robot.getWhacker().getCurrentPosition());
             telemetry.update();
         }
+        robot.whack(-1);
     }
 
     private void updateIntakes()
