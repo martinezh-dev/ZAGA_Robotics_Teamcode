@@ -129,7 +129,7 @@ public class ATCombinedR extends LinearOpMode
 
     private final boolean USE_WEBCAM = true;  // Set true to use a webcam, or false for a phone camera
     private final int DESIRED_TAG_ID = -1;    // The tag you want to approach, or set to -1 for ANY tag.
-    private final String DESIRED_CLUSTER_NAME = "BLUE SCORING"; // The cluster name you want to approach, or set null for ANY cluster.
+    private final String DESIRED_CLUSTER_NAME = "RED SCORING"; // The cluster name you want to approach, or set null for ANY cluster.
 
     private VisionPortal visionPortal;               // Used to manage the video source.
     private AprilTagProcessor aprilTag;              // Used for managing the AprilTag detection process.
