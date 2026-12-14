@@ -47,7 +47,7 @@ public class DriverMode extends LinearOpMode
     private static final int TOLERANCE_TICKS = 10;
     private final int DOWN_TICKS = -115;
 
-    private final int SHOOTING_RANGE_IN = 58;
+    //private final int SHOOTING_RANGE_IN = 58;
 
     private boolean blasting = false;
 
@@ -56,9 +56,9 @@ public class DriverMode extends LinearOpMode
     private int flipDrive = 1;
 
     private int deadStop = 1;
-    boolean inRange;
+    //boolean inRange;
 
-    Camera webcam = null;
+    //Camera webcam = null;
 
 
 
@@ -66,7 +66,7 @@ public class DriverMode extends LinearOpMode
     public void runOpMode()
     {
         robot.init(hardwareMap, true);
-        webcam = robot.getCamera();
+        //webcam = robot.getCamera();
 
         // Outputs that robot is initialized
         telemetry.addData("Status", "Initialized");
@@ -82,7 +82,7 @@ public class DriverMode extends LinearOpMode
         while (opModeIsActive())
         {
             //AprilTag Tracking Settings
-            AprilTagClusterDetection closestCluster = null;
+            /*AprilTagClusterDetection closestCluster = null;
             List<AprilTagDetection> detections = webcam.getTags();
             for(AprilTagDetection detection : detections)
             {
@@ -90,7 +90,7 @@ public class DriverMode extends LinearOpMode
                 {
 
                 }
-            }
+            }*/
 
             double max;
 
@@ -134,14 +134,14 @@ public class DriverMode extends LinearOpMode
                 rotate(90);
             }*/
 
-            if(gamepad1.yWasReleased())
+            /*if(gamepad1.yWasReleased())
             {
                 robot.whack(-1);
             }
             else if(gamepad1.xWasReleased())
             {
                 robot.whack(DOWN_TICKS);
-            }
+            }*/
 
             // Test code that powers each motor individually based on gamepad input
             
@@ -160,6 +160,17 @@ public class DriverMode extends LinearOpMode
 
 
             //Gamepad 2 Settings
+
+            if(gamepad2.dpad_up)
+            {
+                robot.getWhacker().setPower(-0.5);
+            }
+            else if(gamepad2.dpad_down)
+            {
+                robot.getWhacker().setPower(0.5);
+            }else {
+                robot.getWhacker().setPower(0);
+            }
 
             if(gamepad2.leftBumperWasReleased())
             {
